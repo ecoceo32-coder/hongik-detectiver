@@ -482,3 +482,7 @@ details summary .q{min-width:1.4em}
 .tscm-band .sec-kicker{color:var(--gold-2)}
 /* prose spacing inside notice/callout on colored bands */
 .tscm-band a{color:#e6c98a;text-decoration:underline;text-underline-offset:3px}
+/* Korean line breaking + headline highlight */
+body{word-break:keep-all;overflow-wrap:break-word}
+h1.hero-title em{background:linear-gradient(transparent 64%,var(--gold-soft) 64%);padding:0 .04em}
+h1.hero-title em::after{display:none}
