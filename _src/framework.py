@@ -11,7 +11,7 @@ LEGAL = {
 }
 
 
-def head(p, title, desc, canonical, keywords, jsonld, og_type="website", extra_head=""):
+def head(p, title, desc, canonical, keywords, jsonld, og_type="website", extra_head="", robots="index,follow,max-image-preview:large"):
     return f"""<!DOCTYPE html>
 <html lang="ko">
 <head>
@@ -21,7 +21,7 @@ def head(p, title, desc, canonical, keywords, jsonld, og_type="website", extra_h
 <meta name="description" content="{desc}">
 <meta name="keywords" content="{keywords}">
 <meta name="author" content="주식회사 탐정법인홍익">
-<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="robots" content="{robots}">
 <link rel="canonical" href="{canonical}">
 <meta property="og:type" content="{og_type}">
 <meta property="og:site_name" content="홍익탐정 | 탐정법인 홍익">
@@ -151,10 +151,10 @@ def organization_jsonld():
 }}"""
 
 
-def page(p, *, title, desc, path, keywords, body, jsonld="", active="", og_type="website", extra_head=""):
+def page(p, *, title, desc, path, keywords, body, jsonld="", active="", og_type="website", extra_head="", robots="index,follow,max-image-preview:large"):
     canonical = SITE + path
     return (
-        head(p, title, desc, canonical, keywords, jsonld, og_type=og_type, extra_head=extra_head)
+        head(p, title, desc, canonical, keywords, jsonld, og_type=og_type, extra_head=extra_head, robots=robots)
         + "\n<body>\n"
         + header(p, active)
         + '\n<main id="main">\n'

@@ -306,7 +306,7 @@ write(
         path="/thanks/",
         keywords="홍익탐정 상담 접수",
         body=THANKS,
-        extra_head='<meta name="robots" content="noindex,follow">\n',
+        robots="noindex,follow",
     ),
 )
 
