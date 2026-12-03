@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>홍익탐정 블로그 | 도청탐지·감청탐지·몰카탐지·가상자산 추적</title>
+    <link>https://ecoceo32-coder.github.io/hongik-detectiver/blog/</link>
+    <atom:link href="https://ecoceo32-coder.github.io/hongik-detectiver/feed.xml" rel="self" type="application/rss+xml" />
+    <description>도청탐지·감청탐지·몰카탐지와 가상자산 추적을 의뢰하기 전에 확인해야 할 기준. 점검 절차, 사용 장비, 비용 산정 방식, 보고서 구성, 법적 근거를 정리한 홍익탐정 블로그입니다.</description>
+    <language>ko</language>
+    <lastBuildDate>Fri, 04 Dec 2026 06:01:07 +0900</lastBuildDate>
+    <generator>Hongik Detective static site</generator>
+    <copyright>© 2026 주식회사 탐정법인홍익. All rights reserved.</copyright>
+    <item>
+      <title>도청탐지, 언제 필요하고 비용은 얼마일까 — 회의실·회장실 점검의 실제 기준</title>
+      <link>https://ecoceo32-coder.github.io/hongik-detectiver/blog/wiretap-detection/</link>
+      <guid isPermaLink="true">https://ecoceo32-coder.github.io/hongik-detectiver/blog/wiretap-detection/</guid>
+      <pubDate>Thu, 03 Dec 2026 09:00:00 +0900</pubDate>
+      <category>도청탐지</category>
+      <description>도청탐지가 필요한 신호, 회의실·회장실 점검 절차, 사용 장비와 보고서 구성, 오피스텔 20평 약 200만 원·기업 평당 견적까지 정리했습니다.</description>
+    </item>
+    <item>
+      <title>감청탐지 업체, 등록 여부부터 확인하세요 — 통신비밀보호법이 정한 기준</title>
+      <link>https://ecoceo32-coder.github.io/hongik-detectiver/blog/eavesdropping-detection/</link>
+      <guid isPermaLink="true">https://ecoceo32-coder.github.io/hongik-detectiver/blog/eavesdropping-detection/</guid>
+      <pubDate>Thu, 03 Dec 2026 09:00:00 +0900</pubDate>
+      <category>감청탐지</category>
+      <description>불법감청설비탐지업은 법인만 등록할 수 있습니다. 통신비밀보호법 제10조의3이 정한 등록 요건과, 의뢰 전에 확인해야 할 다섯 가지를 정리했습니다.</description>
+    </item>
+    <item>
+      <title>몰카탐지 체크리스트 — 오피스텔·숙박업소·화장실에서 실제로 보는 곳</title>
+      <link>https://ecoceo32-coder.github.io/hongik-detectiver/blog/hidden-camera-detection/</link>
+      <guid isPermaLink="true">https://ecoceo32-coder.github.io/hongik-detectiver/blog/hidden-camera-detection/</guid>
+      <pubDate>Thu, 03 Dec 2026 09:00:00 +0900</pubDate>
+      <category>몰카탐지</category>
+      <description>몰래카메라가 숨는 위치와 무선·저장형의 차이, 직접 확인의 한계, 전문 점검 절차와 법적 기준(개인정보 보호법 제25조·성폭력처벌법 제14조)을 정리했습니다.</description>
+    </item>
+    <item>
+      <title>가상자산 추적, 이혼 소송에서 거래내역이 증거가 되려면</title>
+      <link>https://ecoceo32-coder.github.io/hongik-detectiver/blog/crypto-asset-tracing/</link>
+      <guid isPermaLink="true">https://ecoceo32-coder.github.io/hongik-detectiver/blog/crypto-asset-tracing/</guid>
+      <pubDate>Thu, 03 Dec 2026 09:00:00 +0900</pubDate>
+      <category>가상자산 추적</category>
+      <description>지갑과 트랜잭션은 무엇을 남기고 무엇을 남기지 않는지, 업비트 거래내역 약 70페이지 분석 사례, 증거 요건과 회수·성공보수 구조를 정리했습니다.</description>
+    </item>
+  </channel>
+</rss>

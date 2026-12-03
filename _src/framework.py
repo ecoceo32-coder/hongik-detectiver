@@ -34,8 +34,9 @@ def head(p, title, desc, canonical, keywords, jsonld, og_type="website", extra_h
 <meta name="theme-color" content="#0d1a30">
 <link rel="icon" href="{p}assets/img/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="{p}assets/img/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="홍익탐정 블로그" href="{SITE}/feed.xml">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
-<link rel="stylesheet" href="{p}assets/css/style.css?v=20261203a">
+<link rel="stylesheet" href="{p}assets/css/style.css?v=20261204a">
 {extra_head}{jsonld}
 </head>"""
 
@@ -126,7 +127,7 @@ def footer(p):
   </div>
 </footer>
 <a class="sticky-cta" href="{p}#consult"><span class="btn btn-primary">상담신청 — 이름·전화번호·이메일</span></a>
-<script src="{p}assets/js/main.js?v=20261203a" defer></script>"""
+<script src="{p}assets/js/main.js?v=20261204a" defer></script>"""
 
 
 def organization_jsonld():

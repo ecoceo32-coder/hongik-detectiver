@@ -46,6 +46,7 @@ HOME_BODY = f"""
     <div>
       <span class="eyebrow">TSCM · Digital Forensics · Crypto Trace</span>
       <h1 class="hero-title">보이지 않는 위협을,<br><em>증거</em>로 남기는 일.</h1>
+      <p class="hero-def">홍익탐정(㈜탐정법인홍익)은 도청·감청·몰래카메라 탐지(TSCM), 디지털 포렌식·데이터 복구, 가상자산 추적·회수, 기업 리스크 예방관리를 수행하는 법인 탐정·보안 전문 서비스입니다.</p>
       <p class="hero-lead">회의실과 회장실의 도청·감청, 오피스텔과 화장실의 몰래카메라, 지워진 휴대폰 데이터, 빠져나간 가상자산. 탐정법인 홍익은 현장에서 확인한 사실을 <strong>사용 장비와 측정 시간까지 적은 보고서</strong>로 정리해 드립니다.</p>
       <div class="hero-actions">
         <a class="btn btn-primary btn-lg" href="#consult">상담신청 <span aria-hidden="true">{ARROW}</span></a>
