@@ -36,13 +36,14 @@ def head(p, title, desc, canonical, keywords, jsonld, og_type="website", extra_h
 <link rel="apple-touch-icon" href="{p}assets/img/apple-touch-icon.png">
 <link rel="alternate" type="application/rss+xml" title="홍익탐정 블로그" href="{SITE}/feed.xml">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
-<link rel="stylesheet" href="{p}assets/css/style.css?v=20261204a">
+<link rel="stylesheet" href="{p}assets/css/style.css?v=20261204b">
 {extra_head}{jsonld}
 </head>"""
 
 
 NAVS = [
     ("services", "4대 서비스", "/#services"),
+    ("team", "인력·고객", "/#team"),
     ("tscm", "TSCM 기준·FAQ", "/#tscm"),
     ("blog", "블로그", "/blog/"),
 ]
@@ -127,7 +128,7 @@ def footer(p):
   </div>
 </footer>
 <a class="sticky-cta" href="{p}#consult"><span class="btn btn-primary">상담신청 — 이름·전화번호·이메일</span></a>
-<script src="{p}assets/js/main.js?v=20261204a" defer></script>"""
+<script src="{p}assets/js/main.js?v=20261204b" defer></script>"""
 
 
 def organization_jsonld():

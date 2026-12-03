@@ -14,6 +14,10 @@ FAQ_PAIRS = [
         "현장 출입과 점검 범위는 건물 관리 권한이 있는 분과 먼저 조율합니다. 방문 시간, 복장, 차량, 장비 반입 방식까지 외부에 드러나지 않도록 조정할 수 있고, 일반 업무 시간에 진행해도 무리가 없습니다. 다만 누구에게 어디까지 알릴지는 의뢰인과 담당자가 미리 정합니다.",
     ),
     (
+        "점검은 어떤 인력이 하나요?",
+        "도청·감청·몰래카메라 탐지(TSCM)는 국정원 과학수사 파트에서 평생 점검 업무를 하던 인력이 직접 참여합니다. 조직 전체로는 국정원 출신 전·현직 약 600명과 일반 탐정 100여 명이 함께 민간정보기관 업무를 수행하고 있고, 디지털 포렌식·복구는 명정보기술과 함께 진행합니다.",
+    ),
+    (
         "보고서는 어디에 쓸 수 있나요?",
         "사용 장비와 측정 시간, 점검 항목이 적힌 보고서는 공공기관 제출, 아파트 입주자대표회의 공유, 사내 보안 점검 기록, 분쟁 시 참고 자료로 활용할 수 있습니다. 다만 보고서는 점검 사실을 증명하는 문서이고, 법원의 감정서를 대신하지는 않습니다.",
     ),
@@ -53,6 +57,7 @@ HOME_BODY = f"""
         <a class="btn btn-ghost btn-lg" href="#services">4대 서비스 보기</a>
       </div>
       <ul class="hero-chips">
+        <li class="chip">{CHECK} 국정원 출신 인력</li>
         <li class="chip">{CHECK} 전국 출장 점검</li>
         <li class="chip">{CHECK} 정밀 보고서 제출</li>
         <li class="chip">{CHECK} 비공개 점검</li>
@@ -83,10 +88,56 @@ HOME_BODY = f"""
 
 <section class="stats">
   <div class="wrap stats-grid">
+    <div class="stat"><b>약 600명</b><span>국정원 출신 전·현직 인력이 함께합니다</span></div>
+    <div class="stat"><b>100여 명</b><span>일반 탐정 인력이 현장을 직접 확인합니다</span></div>
     <div class="stat"><b>4개 영역</b><span>TSCM · 디지털 포렌식 · 가상자산 추적 · 기업 리스크</span></div>
     <div class="stat"><b>전국 출장</b><span>지방 현장까지 직접 방문해 점검합니다</span></div>
-    <div class="stat"><b>평당 견적</b><span>기업 사무실은 면적 기준으로 산정합니다</span></div>
-    <div class="stat"><b>보고서 제출</b><span>장비·시간·항목을 남긴 문서로 결과를 드립니다</span></div>
+  </div>
+</section>
+
+<section class="sec sec-alt" id="team">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-kicker">Organization</span>
+      <h2>민간정보기관의 인력과 협력망으로 움직입니다</h2>
+      <p>홍익은 국정원 출신 전·현직 약 600명과 일반 탐정 100여 명이 함께 민간정보기관 업무를 수행하는 조직입니다. 정보기관에서 수사와 정보 분석을 하던 인력과 현장에서 뛰던 탐정이 같은 사건을 서로 다른 각도에서 확인합니다.</p>
+    </div>
+    <div class="feature-grid">
+      <div class="feature">
+        <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 4 6v6c0 5 3.4 9.4 8 10 4.6-.6 8-5 8-10V6l-8-4Z"/><path d="m9 12 2 2 4-4"/></svg></div>
+        <h3>국정원 출신 전·현직 약 600명</h3>
+        <p>국가정보원에서 수사와 정보 분석을 하던 전·현직 인력이 함께합니다. 정보기관에서 쓰던 확인 절차와 분석 방식을 민간 의뢰에 맞게 적용합니다.</p>
+      </div>
+      <div class="feature">
+        <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+        <h3>일반 탐정 100여 명</h3>
+        <p>현장 탐문과 사실 확인을 맡는 탐정 인력입니다. 서류와 기록만으로 확인되지 않는 부분을 직접 발로 뛰어 확인합니다.</p>
+      </div>
+      <div class="feature">
+        <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v6c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/><path d="M4 11v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/></svg></div>
+        <h3>기술 협력 — 명정보기술</h3>
+        <p>데이터 복구와 디지털 포렌식은 명정보기술과 함께합니다. 기기 상태가 까다로운 건은 협력 범위 안에서 함께 확인한 뒤 가능 여부를 안내합니다.</p>
+      </div>
+    </div>
+    <div class="split" style="margin-top:70px">
+      <div>
+        <span class="sec-kicker">Clients</span>
+        <h2 style="font-size:clamp(24px,2.5vw,32px)">고객은 기업만이 아닙니다</h2>
+        <p style="margin-top:16px;color:var(--muted)">리스크 예방과 정보·보안 대응이 필요한 조직이라면 규모와 업종을 가리지 않습니다. 기업, 법무법인, 회계법인, 공공기관, 학교까지 각자의 상황에 맞춰 점검 범위를 정합니다.</p>
+        <a class="btn btn-ghost" href="#consult" style="margin-top:20px">조직 단위 상담 신청</a>
+      </div>
+      <div class="media-panel">
+        <h3 style="font-size:18px;margin-bottom:6px">주요 고객층</h3>
+        <p style="font-size:13.5px;color:var(--muted);margin-bottom:8px">아래는 자주 의뢰하시는 조직과, 주로 맡기시는 일입니다.</p>
+        <div class="org-rows">
+          <div class="org-row"><span class="k">기업</span><span class="d">내부 감사, 산업기밀 유출 확인, 회의실·임원실 도청 점검</span></div>
+          <div class="org-row"><span class="k">법무법인</span><span class="d">소송·분쟁에 쓰이는 디지털 증거와 거래내역 정리</span></div>
+          <div class="org-row"><span class="k">회계법인</span><span class="d">횡령·배임 관련 자금 흐름과 자료 확인</span></div>
+          <div class="org-row"><span class="k">공공기관</span><span class="d">청사·회의실 도청·몰래카메라 점검, 시설 보안 확인</span></div>
+          <div class="org-row"><span class="k">학교</span><span class="d">화장실·탈의실 등 시설 점검과 사건 발생 시 초동 대응</span></div>
+        </div>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -106,6 +157,7 @@ HOME_BODY = f"""
           <li>휴대폰·PC·노트북 데이터 복구</li>
           <li>삭제·초기화·침수·파손 기기 점검</li>
           <li>기업 증거 수집과 개인 자료 복구</li>
+          <li>명정보기술과 함께하는 복구·분석</li>
           <li>건별 견적 — 상대적으로 부담이 적은 영역</li>
         </ul>
         <a class="more" href="#forensic">디지털 포렌식 자세히 {ARROW}</a>
@@ -115,6 +167,7 @@ HOME_BODY = f"""
         <h3>TSCM 도청·감청·몰래카메라 탐지</h3>
         <p>주파수 대역과 물리적 은닉 지점을 함께 확인합니다. 결과는 사용 장비, 측정 시간, 점검 항목을 담은 보고서로 제출합니다.</p>
         <ul>
+          <li>국정원 과학수사 출신 인력이 직접 점검</li>
           <li>주파수 스펙트럼 측정 + 육안·물리 점검</li>
           <li>오피스텔 20평 1회 기준 약 200만 원</li>
           <li>기업 사무실은 평당 기준 견적</li>
@@ -158,10 +211,11 @@ HOME_BODY = f"""
         <h2>TSCM 점검은<br>장비를 대 보는 일이 아닙니다</h2>
         <p style="margin-top:18px;color:#a8b6cb">도청·감청 장비는 주파수를 쓰지 않는 경우가 많고, 몰래카메라는 전원과 저장매체가 따로 숨어 있습니다. 그래서 주파수 측정과 물리 점검을 함께 하고, 무엇을 어떻게 확인했는지를 문서로 남깁니다.</p>
         <ul class="band-list">
-          <li><span class="n">1</span><span><strong>주파수 측정</strong> — 상시·간헐적으로 발생하는 신호를 구분해 이상 신호의 위치를 좁혀 갑니다.</span></li>
-          <li><span class="n">2</span><span><strong>물리 점검</strong> — 콘센트, 조명, 연기감지기, 벽면과 가구 뒤 등 은닉 가능 지점을 확인합니다.</span></li>
-          <li><span class="n">3</span><span><strong>보고서 제출</strong> — 사용 장비, 측정 시간, 점검 항목(체크리스트), 판정과 권고를 기록합니다.</span></li>
-          <li><span class="n">4</span><span><strong>전국 출장</strong> — 지방은 등록 업체가 거의 없어 원거리 출장 문의가 많습니다.</span></li>
+          <li><span class="n">1</span><span><strong>전문 인력</strong> — 국정원 과학수사 파트에서 평생 점검 업무를 해 온 인력이 직접 참여합니다.</span></li>
+          <li><span class="n">2</span><span><strong>주파수 측정</strong> — 상시·간헐적으로 발생하는 신호를 구분해 이상 신호의 위치를 좁혀 갑니다.</span></li>
+          <li><span class="n">3</span><span><strong>물리 점검</strong> — 콘센트, 조명, 연기감지기, 벽면과 가구 뒤 등 은닉 가능 지점을 확인합니다.</span></li>
+          <li><span class="n">4</span><span><strong>보고서 제출</strong> — 사용 장비, 측정 시간, 점검 항목(체크리스트), 판정과 권고를 기록합니다.</span></li>
+          <li><span class="n">5</span><span><strong>전국 출장</strong> — 지방은 등록 업체가 거의 없어 원거리 출장 문의가 많습니다.</span></li>
         </ul>
       </div>
       <div class="doc">
@@ -211,6 +265,7 @@ HOME_BODY = f"""
         <div class="price-row"><span class="k">부팅이 안 되는 노트북의 업무 자료</span><span class="v">노트북</span></div>
         <div class="price-row"><span class="k">제조사 서비스센터에서 복구 불가 안내를 받은 기기</span><span class="v">전체</span></div>
         <div class="price-row"><span class="k">회사 자료 유출 정황 확인</span><span class="v">기업</span></div>
+        <div class="price-row"><span class="k">기술 협력</span><span class="v">명정보기술</span></div>
         <p class="price-note">복구 가능성은 기기 상태와 데이터 종류에 따라 다릅니다. 점검 후 가능·불가와 예상 기간을 먼저 알려 드리고 진행 여부를 정합니다.</p>
       </div>
     </div>
@@ -224,6 +279,7 @@ HOME_BODY = f"""
         <li><strong>증거화</strong> — 제출·보관이 가능한 형태로 목록과 해시값을 남깁니다.</li>
         <li><strong>기업 대응</strong> — 내부 유출 정황이 있을 때 열람 범위를 정해 조사합니다.</li>
       </ul>
+      <div class="notice" style="margin-top:26px"><strong>기술 협력 — 명정보기술</strong> — 데이터 복구와 디지털 포렌식 분야는 명정보기술과 함께하고 있습니다. 저장매체 종류와 손상 상태에 따라 장비와 복구 절차가 달라지기 때문에, 단독으로 판단하기 어려운 기기는 협력사와 함께 확인한 뒤 결과를 드립니다.</div>
       <a class="btn btn-ghost" href="#consult" style="margin-top:26px">복구 가능 여부 상담하기</a>
     </div>
   </div>
@@ -311,6 +367,40 @@ HOME_BODY = f"""
   </div>
 </section>
 
+<section class="sec sec-dark" id="vision">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-kicker">Vision</span>
+      <h2>일이 터진 뒤가 아니라,<br>그 전에 막는 탐정</h2>
+      <p>홍익이 가려는 방향은 사후 대응이 아니라 사전 리스크 관리입니다. 기술 부문과 휴민트(인적 정보) 부문을 양축으로 세워, 문제가 커지기 전에 확인하고 정리해 주는 탐정법인이 되는 것이 목표입니다.</p>
+    </div>
+    <div class="split">
+      <div class="doc">
+        <h4>기술 부문 — TECHNOLOGY</h4>
+        <p style="font-size:14.5px;color:#a8b6cb;line-height:1.75;margin:12px 0 18px">장비와 데이터로 확인하는 영역입니다. 눈에 보이지 않는 신호와 기록을 읽어 냅니다.</p>
+        <div class="doc-row"><span>TSCM</span><b>도청·감청·몰래카메라 탐지</b></div>
+        <div class="doc-row"><span>디지털 포렌식</span><b>데이터 복구·증거 분석</b></div>
+        <div class="doc-row"><span>가상자산</span><b>지갑·거래내역 추적</b></div>
+        <div class="doc-row"><span>보안 점검</span><b>회의실·시설 정기 점검</b></div>
+      </div>
+      <div class="doc">
+        <h4>휴민트 부문 — HUMAN INTELLIGENCE</h4>
+        <p style="font-size:14.5px;color:#a8b6cb;line-height:1.75;margin:12px 0 18px">사람을 통해 확인하는 영역입니다. 기록에 남지 않는 사실을 현장에서 확인합니다.</p>
+        <div class="doc-row"><span>현장 조사</span><b>탐문·실사</b></div>
+        <div class="doc-row"><span>사실 확인</span><b>신원·소재·관계</b></div>
+        <div class="doc-row"><span>동향 파악</span><b>조직 내부·시장 정보</b></div>
+        <div class="doc-row"><span>인적 정보</span><b>전·현직 정보기관 인력의 경험</b></div>
+      </div>
+    </div>
+    <div class="notice" style="margin-top:44px;background:rgba(255,255,255,.05);border-left-color:var(--gold-2);color:#c6d2e2">
+      <strong style="color:#fff">사전 리스크 관리</strong> — 점검과 확인을 미리 해 두면, 같은 상황에서 조직이 쓸 수 있는 선택지가 달라집니다. 홍익은 사건이 터진 뒤에 수습하는 탐정이 아니라, 터지기 전에 막아 주는 탐정법인을 지향합니다.
+    </div>
+    <div class="hero-actions" style="margin-top:34px">
+      <a class="btn btn-outline-light btn-lg" href="#consult">사전 리스크 점검 상담</a>
+    </div>
+  </div>
+</section>
+
 <section class="sec sec-alt" id="legal">
   <div class="wrap">
     <div class="sec-head">
@@ -370,7 +460,7 @@ HOME_BODY = f"""
   <div class="wrap">
     <div class="sec-head center">
       <span class="sec-kicker">FAQ</span>
-      <h2>자주 묻는 다섯 가지</h2>
+      <h2>자주 묻는 여섯 가지</h2>
       <p>상담 전에 가장 많이 확인하시는 내용입니다.</p>
     </div>
     <div class="faq">

@@ -488,3 +488,15 @@ details summary .q{min-width:1.4em}
 body{word-break:keep-all;overflow-wrap:break-word}
 h1.hero-title em{background:linear-gradient(transparent 64%,var(--gold-soft) 64%);padding:0 .04em}
 h1.hero-title em::after{display:none}
+/* org clients list */
+.org-rows{display:grid}
+.org-row{display:grid;grid-template-columns:92px 1fr;gap:16px;align-items:baseline;padding:14px 0;border-bottom:1px solid var(--line)}
+.org-row:last-child{border-bottom:0}
+.org-row .k{font-size:15px;font-weight:800;color:var(--ink);letter-spacing:-0.01em}
+.org-row .d{font-size:14.5px;color:var(--muted);line-height:1.65}
+@media (max-width:560px){
+  .org-row{grid-template-columns:1fr;gap:3px}
+  .org-row .k{font-size:14.5px}
+}
+.sec-dark .notice{background:rgba(255,255,255,.05);color:#c6d2e2}
+.sec-dark .notice strong{color:#fff}
