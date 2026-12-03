@@ -306,6 +306,7 @@ write(
         path="/thanks/",
         keywords="홍익탐정 상담 접수",
         body=THANKS,
+        extra_head='<meta name="robots" content="noindex,follow">\n',
     ),
 )
 
@@ -338,7 +339,7 @@ write(
 PAGES.remove("404.html")
 
 # ---------------------------------------------------------------- sitemap / robots
-urls = ["/", "/blog/", "/privacy/", "/thanks/"] + [f"/blog/{p['slug']}/" for p in blog.POSTS]
+urls = ["/", "/blog/", "/privacy/"] + [f"/blog/{p['slug']}/" for p in blog.POSTS]
 sm = [
     '<?xml version="1.0" encoding="UTF-8"?>',
     '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
