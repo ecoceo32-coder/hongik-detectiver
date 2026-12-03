@@ -16,6 +16,8 @@
 | `/privacy/` | 개인정보처리방침 |
 | `/thanks/` | 상담 접수 완료 |
 | `/sitemap.xml`, `/robots.txt` | 검색엔진 등록용 |
+| `/llms.txt` | AI 검색(ChatGPT·퍼플렉시티 등)용 서비스 요약 — 정의, 4대 서비스, 기준 단가, 법적 근거, 주요 URL |
+| `/feed.xml` | 블로그 RSS 2.0 피드(글 4편) |
 
 ## 수정 방법
 
@@ -31,7 +33,7 @@ git add -A && git commit -m "문구 수정" && git push
 - `_src/framework.py` — 공통 head(메타·JSON-LD), 헤더, 푸터, 회사 정보
 - `_src/home.py` — 홈페이지 본문·FAQ
 - `_src/blog.py`, `_src/blog2.py` — 블로그 목록과 글 4편
-- `_src/build.py` — 페이지 조립, sitemap·robots 생성
+- `_src/build.py` — 페이지 조립, sitemap·robots·llms.txt·feed.xml 생성
 - `assets/css/style.css`, `assets/js/main.js` — 디자인·동작 (직접 수정 가능)
 
 ## 상담 폼
