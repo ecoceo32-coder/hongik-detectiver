@@ -7,7 +7,7 @@
 
 | 경로 | 내용 |
 | --- | --- |
-| `/` | 홈 — 인력·고객층·비전, 4대 서비스, TSCM 비용·보고서, 법적 근거, FAQ, 상담신청 폼 |
+| `/` | 홈 — 인력·고객층·비전, 4대 서비스, TSCM 비용·보고서, 현장 기록 사진, 법적 근거, FAQ, 상담신청 폼 |
 | `/blog/` | 블로그 목록 |
 | `/blog/wiretap-detection/` | 도청탐지 기준·비용 |
 | `/blog/eavesdropping-detection/` | 감청탐지 업체 등록 기준(통신비밀보호법 제10조의3) |
@@ -35,6 +35,7 @@ git add -A && git commit -m "문구 수정" && git push
 - `_src/blog.py`, `_src/blog2.py` — 블로그 목록과 글 4편
 - `_src/build.py` — 페이지 조립, sitemap·robots·llms.txt·feed.xml 생성
 - `assets/css/style.css`, `assets/js/main.js` — 디자인·동작 (직접 수정 가능)
+- `assets/img/field-*.webp` — 홈 현장 기록 사진(공식 블로그 원본을 크롭·보정), `tscm-band.webp` — TSCM 밴드 배경
 
 ## 상담 폼
 
@@ -48,4 +49,4 @@ git add -A && git commit -m "문구 수정" && git push
 
 ## 홈 섹션 순서 (2026-12-04 기준)
 
-hero → 지표(600명·100여 명) → 인력·고객(`#team`) → 4대 서비스(`#services`) → TSCM(`#tscm`) → 비용 → 포렌식(`#forensic`) → 가상자산(`#crypto`) → 기업 리스크(`#corporate`) → 진행 순서 → 비전(`#vision`) → 법적 근거(`#legal`) → 보고서(`#report-spec`) → FAQ(`#faq`) → 상담(`#consult`)
+hero → 지표(600명·100여 명) → 인력·고객(`#team`) → 4대 서비스(`#services`) → TSCM(`#tscm`) → 현장 기록(`#field`, 사진 4장) → 비용 → 포렌식(`#forensic`) → 가상자산(`#crypto`) → 기업 리스크(`#corporate`) → 진행 순서 → 비전(`#vision`) → 법적 근거(`#legal`) → 보고서(`#report-spec`) → FAQ(`#faq`) → 상담(`#consult`)
