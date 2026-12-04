@@ -204,6 +204,7 @@ HOME_BODY = f"""
 </section>
 
 <section class="sec tscm-band" id="tscm">
+  <div class="band-photo" aria-hidden="true"></div>
   <div class="wrap">
     <div class="band-grid">
       <div>
@@ -230,6 +231,59 @@ HOME_BODY = f"""
         <p style="margin:18px 0 0;font-size:13px;color:#9fb0c8;line-height:1.65">점검 범위와 보고서 분량은 현장 면적과 목적에 따라 달라집니다. 필요한 항목은 상담에서 정합니다.</p>
       </div>
     </div>
+  </div>
+</section>
+
+<section class="sec sec-alt field-notes" id="field">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="sec-kicker">Field Records</span>
+      <h2>현장에서 실제로 확인하는 지점</h2>
+      <p>같은 점검이라도 어디를 어떻게 보느냐에 따라 결과가 달라집니다. 아래는 사무실과 회의실 현장에서 남긴 실제 점검 기록입니다.</p>
+    </div>
+    <div class="field-grid">
+      <figure class="field-card">
+        <div class="field-shot">
+          <img src="assets/img/field-meeting.webp" alt="회의실에서 휴대용 탐지 장비로 도청·감청 신호를 확인하는 점검 장면" width="700" height="875" loading="lazy" decoding="async">
+          <span class="field-num">01</span>
+        </div>
+        <figcaption>
+          <b>회의실·임원실</b>
+          <span>상시 동작하는 송신 장비가 있는지 확인합니다.</span>
+        </figcaption>
+      </figure>
+      <figure class="field-card">
+        <div class="field-shot">
+          <img src="assets/img/field-ceiling.webp" alt="천장 점검구를 열고 조명기구 안쪽 케이블을 점검하는 모습" width="700" height="875" loading="lazy" decoding="async">
+          <span class="field-num">02</span>
+        </div>
+        <figcaption>
+          <b>천장·조명</b>
+          <span>점검구를 열고 조명기구와 연기감지기 안쪽까지 봅니다.</span>
+        </figcaption>
+      </figure>
+      <figure class="field-card">
+        <div class="field-shot">
+          <img src="assets/img/field-outlet.webp" alt="콘센트를 분리해 열화상 카메라로 발열과 부착물을 확인하는 장면" width="700" height="875" loading="lazy" decoding="async">
+          <span class="field-num">03</span>
+        </div>
+        <figcaption>
+          <b>콘센트·배선</b>
+          <span>열화상 카메라로 발열과 부착물을 확인합니다.</span>
+        </figcaption>
+      </figure>
+      <figure class="field-card">
+        <div class="field-shot">
+          <img src="assets/img/field-analysis.webp" alt="모니터와 노트북으로 주파수 스펙트럼 측정값을 분석하는 모습" width="700" height="875" loading="lazy" decoding="async">
+          <span class="field-num">04</span>
+        </div>
+        <figcaption>
+          <b>측정 기록</b>
+          <span>스펙트럼 값을 실시간으로 읽어 신호 위치를 좁힙니다.</span>
+        </figcaption>
+      </figure>
+    </div>
+    <p class="field-note">사진은 실제 점검 현장에서 촬영한 기록입니다. 현장 사진과 측정값은 점검 보고서에 함께 첨부됩니다.</p>
   </div>
 </section>
 

@@ -500,3 +500,43 @@ h1.hero-title em::after{display:none}
 }
 .sec-dark .notice{background:rgba(255,255,255,.05);color:#c6d2e2}
 .sec-dark .notice strong{color:#fff}
+
+/* ---------- 현장 기록 사진 ---------- */
+.band-photo{
+  position:absolute;right:0;top:0;bottom:0;width:54%;
+  background:url("../img/tscm-band.webp") center/cover no-repeat;
+  opacity:.32;mix-blend-mode:luminosity;pointer-events:none;
+  -webkit-mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.55) 40%,#000 80%);
+  mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.55) 40%,#000 80%);
+}
+.field-notes .sec-head{max-width:780px}
+.field-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.field-card{
+  margin:0;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;
+  box-shadow:var(--shadow-sm);transition:transform .18s ease,box-shadow .18s ease;
+}
+.field-card:hover{transform:translateY(-3px);box-shadow:var(--shadow-md)}
+.field-shot{position:relative;aspect-ratio:4/5;overflow:hidden;background:#e9edf3}
+.field-shot img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.field-card:hover .field-shot img{transform:scale(1.03)}
+.field-num{
+  position:absolute;left:12px;top:12px;min-width:32px;height:26px;padding:0 8px;display:grid;place-items:center;
+  border-radius:8px;background:rgba(13,26,48,.72);color:var(--gold-2);font-size:11.5px;font-weight:800;
+  letter-spacing:.08em;backdrop-filter:blur(4px);
+}
+.field-card figcaption{padding:16px 18px 18px}
+.field-card figcaption b{display:block;font-size:15.5px;color:var(--ink);letter-spacing:-0.02em;line-height:1.4}
+.field-card figcaption span{display:block;margin-top:6px;font-size:13px;line-height:1.6;color:var(--muted)}
+.field-note{margin:26px 0 0;font-size:13px;color:var(--muted)}
+@media (max-width:1080px){
+  .band-photo{width:64%;opacity:.24}
+  .field-grid{grid-template-columns:repeat(2,1fr);gap:18px}
+}
+@media (max-width:960px){
+  .band-photo{width:100%;opacity:.15}
+}
+@media (max-width:560px){
+  .field-grid{grid-template-columns:1fr;gap:16px}
+  .field-shot{aspect-ratio:4/3}
+  .field-card figcaption{padding:14px 16px 16px}
+}
