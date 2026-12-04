@@ -9,17 +9,22 @@
   iframe{width:390px;height:820px;border:0;background:#fff;border-radius:10px}
 </style>
 <div class="row">
-  <figure><iframe data-y="0" src="/hongik-detectiver/" title="hero"></iframe><figcaption>hero</figcaption></figure>
-  <figure><iframe data-y="3000" src="/hongik-detectiver/" title="tscm"></iframe><figcaption>TSCM 밴드</figcaption></figure>
-  <figure><iframe data-y="3650" src="/hongik-detectiver/" title="field"></iframe><figcaption>현장 기록</figcaption></figure>
-  <figure><iframe data-y="4300" src="/hongik-detectiver/" title="field2"></iframe><figcaption>현장 기록 하단·비용</figcaption></figure>
+  <figure><iframe aria-hidden="true" data-sel="" data-off="0" src="/hongik-detectiver/" title="hero"></iframe><figcaption>hero</figcaption></figure>
+  <figure><iframe aria-hidden="true" data-sel="#tscm" data-off="0" src="/hongik-detectiver/" title="tscm"></iframe><figcaption>TSCM 밴드</figcaption></figure>
+  <figure><iframe aria-hidden="true" data-sel="#field" data-off="0" src="/hongik-detectiver/" title="field"></iframe><figcaption>현장 기록</figcaption></figure>
+  <figure><iframe aria-hidden="true" data-sel="#field" data-off="560" src="/hongik-detectiver/" title="field2"></iframe><figcaption>현장 기록 카드·비용</figcaption></figure>
 </div>
 <script>
   document.querySelectorAll('iframe').forEach(function (f) {
+    function go() {
+      try {
+        var d = f.contentDocument, el = f.dataset.sel ? d.querySelector(f.dataset.sel) : null;
+        if (el) el.scrollIntoView();
+        f.contentWindow.scrollBy(0, Number(f.dataset.off || 0));
+      } catch (e) {}
+    }
     f.addEventListener('load', function () {
-      var y = Number(f.dataset.y || 0);
-      try { f.contentWindow.scrollTo(0, y); } catch (e) {}
-      setTimeout(function () { try { f.contentWindow.scrollTo(0, y); } catch (e) {} }, 800);
+      go(); setTimeout(go, 900); setTimeout(go, 2000); setTimeout(go, 3500);
     });
   });
 </script>
