@@ -540,3 +540,4 @@ h1.hero-title em::after{display:none}
   .field-shot{aspect-ratio:4/3}
   .field-card figcaption{padding:14px 16px 16px}
 }
+.tscm-band .doc{background:rgba(9,18,34,.38);backdrop-filter:blur(8px);border-color:rgba(255,255,255,.16)}
