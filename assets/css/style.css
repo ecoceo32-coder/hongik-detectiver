@@ -108,8 +108,10 @@ button{font-family:inherit}
 }
 .hero-photo{
   position:absolute;inset:0;z-index:-2;pointer-events:none;
-  background:url("../img/hero-tscm.webp") right 44%/cover no-repeat;
-  opacity:.62;
+  background:
+    linear-gradient(180deg,rgba(7,16,30,.62) 0%,rgba(7,16,30,.16) 34%,rgba(7,16,30,.05) 62%,rgba(7,16,30,.55) 100%),
+    url("../img/hero-tscm.webp") right 44%/cover no-repeat;
+  opacity:.7;
   -webkit-mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.2) 30%,#000 70%);
   mask-image:linear-gradient(90deg,transparent 0%,rgba(0,0,0,.2) 30%,#000 70%);
 }
@@ -136,8 +138,8 @@ h1.hero-title em{font-style:normal;position:relative;white-space:nowrap}
 .btn-hero-gold:hover{background:linear-gradient(180deg,#e2c07d,#cda55a);transform:translateY(-1px);box-shadow:0 16px 34px rgba(201,164,92,.3)}
 .hero .btn-outline-light{color:#eef2f8;border-color:rgba(255,255,255,.28);background:rgba(255,255,255,.05)}
 .hero .btn-outline-light:hover{border-color:#fff;background:rgba(255,255,255,.11)}
-.hero-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:36px;padding-top:26px;border-top:1px solid rgba(255,255,255,.12)}
-.chip{display:inline-flex;align-items:center;gap:7px;font-size:13.5px;font-weight:600;color:#cdd8e7;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:999px;padding:7px 13px}
+.hero-chips{display:flex;flex-wrap:wrap;gap:8px 7px;margin-top:36px;padding-top:26px;border-top:1px solid rgba(255,255,255,.12)}
+.chip{display:inline-flex;align-items:center;gap:7px;font-size:13px;font-weight:600;color:#cdd8e7;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:999px;padding:6px 12px}
 .chip svg{flex:none;color:var(--gold-2);width:14px;height:14px}
 
 /* hero report card */
@@ -180,7 +182,7 @@ section{position:relative}
 .sec-dark .sec-head p{color:#a8b6cb}
 
 /* ---------- strength cards (hero 하단에 겹쳐지는 3단 카드) ---------- */
-.strength{position:relative;background:#fff;padding:0 0 6px}
+.strength{position:relative;display:flow-root;padding:0 0 6px;background:transparent}
 .strength-grid{position:relative;z-index:3;display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:-72px}
 .strength-card{
   position:relative;overflow:hidden;background:#fff;border:1px solid var(--line);border-radius:20px;
@@ -444,7 +446,7 @@ body{padding-bottom:0}
   .nav-toggle{display:flex}
   .header-inner{height:68px}
   .hero-inner{grid-template-columns:1fr;gap:44px;padding:50px 0 92px}
-  .hero-photo{background-position:62% center;opacity:.45}
+  .hero-photo{background-position:70% 28%;opacity:.4}
   .report-card{max-width:520px;transform:none}
   .hero-def{max-width:none}
   .hero-lead{max-width:none}
@@ -514,7 +516,7 @@ details summary .q{min-width:1.4em}
 .tscm-band a{color:#e6c98a;text-decoration:underline;text-underline-offset:3px}
 /* Korean line breaking + headline highlight */
 body{word-break:keep-all;overflow-wrap:break-word}
-h1.hero-title em{background:linear-gradient(transparent 66%,rgba(201,164,92,.34) 66%);padding:0 .04em}
+h1.hero-title em{background:linear-gradient(transparent 68%,rgba(214,178,108,.46) 68%);padding:0 .04em}
 h1.hero-title em::after{display:none}
 /* org clients list */
 .org-rows{display:grid}
