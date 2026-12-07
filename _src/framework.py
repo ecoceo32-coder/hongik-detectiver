@@ -36,7 +36,7 @@ def head(p, title, desc, canonical, keywords, jsonld, og_type="website", extra_h
 <link rel="apple-touch-icon" href="{p}assets/img/apple-touch-icon.png">
 <link rel="alternate" type="application/rss+xml" title="홍익탐정 블로그" href="{SITE}/feed.xml">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
-<link rel="stylesheet" href="{p}assets/css/style.css?v=20261207f">
+<link rel="stylesheet" href="{p}assets/css/style.css?v=20261207g">
 {extra_head}{jsonld}
 </head>"""
 

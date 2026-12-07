@@ -516,7 +516,7 @@ details summary .q{min-width:1.4em}
 .tscm-band a{color:#e6c98a;text-decoration:underline;text-underline-offset:3px}
 /* Korean line breaking + headline highlight */
 body{word-break:keep-all;overflow-wrap:break-word}
-h1.hero-title em{background:linear-gradient(transparent 70%,rgba(226,192,125,.42) 70%);padding:0 .04em}
+h1.hero-title em{background:linear-gradient(transparent 84%,rgba(226,192,125,.6) 84%);padding:0 .04em}
 h1.hero-title em::after{display:none}
 /* org clients list */
 .org-rows{display:grid}
