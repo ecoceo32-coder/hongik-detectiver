@@ -182,7 +182,7 @@ section{position:relative}
 .sec-dark .sec-head p{color:#a8b6cb}
 
 /* ---------- strength cards (hero 하단에 겹쳐지는 3단 카드) ---------- */
-.strength{position:relative;display:flow-root;padding:0 0 6px;background:transparent}
+.strength{position:relative;display:flow-root;padding:0 0 6px;background:var(--bg-alt)}
 .strength-grid{position:relative;z-index:3;display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:-72px}
 .strength-card{
   position:relative;overflow:hidden;background:#fff;border:1px solid var(--line);border-radius:20px;

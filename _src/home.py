@@ -65,7 +65,6 @@ HOME_BODY = f"""
         <li class="chip">{CHECK} 전국 출장 점검</li>
         <li class="chip">{CHECK} 정밀 보고서 제출</li>
         <li class="chip">{CHECK} 비공개 점검</li>
-        <li class="chip">{CHECK} 기업·개인 상담</li>
       </ul>
     </div>
     <div class="report-card">
