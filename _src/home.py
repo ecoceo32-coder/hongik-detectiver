@@ -2,6 +2,9 @@
 
 CHECK = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>'
 ARROW = '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>'
+IC_SHIELD = '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 4 6v6c0 5 3.4 9.4 8 10 4.6-.6 8-5 8-10V6l-8-4Z"/><path d="m9 12 2 2 4-4"/></svg>'
+IC_FIELD = '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>'
+IC_REPORT = '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6"/><path d="M8 13h8"/><path d="M8 17h5"/></svg>'
 
 
 def _row(n):
@@ -46,15 +49,16 @@ FAQ_HTML = "\n".join(
 
 HOME_BODY = f"""
 <section class="hero">
+  <div class="hero-photo" aria-hidden="true"></div>
   <div class="wrap hero-inner">
-    <div>
+    <div class="hero-copy">
       <span class="eyebrow">TSCM · Digital Forensics · Crypto Trace</span>
       <h1 class="hero-title">보이지 않는 위협을,<br><em>증거</em>로 남기는 일.</h1>
       <p class="hero-def">홍익탐정(㈜탐정법인홍익)은 도청·감청·몰래카메라 탐지(TSCM), 디지털 포렌식·데이터 복구, 가상자산 추적·회수, 기업 리스크 예방관리를 수행하는 법인 탐정·보안 전문 서비스입니다.</p>
       <p class="hero-lead">회의실과 회장실의 도청·감청, 오피스텔과 화장실의 몰래카메라, 지워진 휴대폰 데이터, 빠져나간 가상자산. 탐정법인 홍익은 현장에서 확인한 사실을 <strong>사용 장비와 측정 시간까지 적은 보고서</strong>로 정리해 드립니다.</p>
       <div class="hero-actions">
-        <a class="btn btn-primary btn-lg" href="#consult">상담신청 <span aria-hidden="true">{ARROW}</span></a>
-        <a class="btn btn-ghost btn-lg" href="#services">4대 서비스 보기</a>
+        <a class="btn btn-hero-gold btn-lg" href="#consult">상담신청 <span aria-hidden="true">{ARROW}</span></a>
+        <a class="btn btn-outline-light btn-lg" href="#services">4대 서비스 보기</a>
       </div>
       <ul class="hero-chips">
         <li class="chip">{CHECK} 국정원 출신 인력</li>
@@ -86,12 +90,31 @@ HOME_BODY = f"""
   </div>
 </section>
 
-<section class="stats">
-  <div class="wrap stats-grid">
-    <div class="stat"><b>약 600명</b><span>국정원 출신 전·현직 인력이 함께합니다</span></div>
-    <div class="stat"><b>100여 명</b><span>일반 탐정 인력이 현장을 직접 확인합니다</span></div>
-    <div class="stat"><b>4개 영역</b><span>TSCM · 디지털 포렌식 · 가상자산 추적 · 기업 리스크</span></div>
-    <div class="stat"><b>전국 출장</b><span>지방 현장까지 직접 방문해 점검합니다</span></div>
+<section class="strength" aria-label="홍익탐정의 핵심 강점">
+  <div class="wrap">
+    <div class="strength-grid">
+      <article class="strength-card">
+        <span class="strength-badge">Trust 01</span>
+        <div class="ico">{IC_SHIELD}</div>
+        <b>약 600명</b>
+        <span class="lb">국정원 출신 전·현직 인력</span>
+        <p>정보기관에서 수사와 정보 분석을 하던 인력이 확인 절차와 분석을 맡습니다.</p>
+      </article>
+      <article class="strength-card">
+        <span class="strength-badge">Trust 02</span>
+        <div class="ico">{IC_FIELD}</div>
+        <b>100여 명</b>
+        <span class="lb">일반 탐정 · 전국 출장</span>
+        <p>현장 탐문과 사실 확인을 직접 하고, 지방 현장까지 방문해 점검합니다.</p>
+      </article>
+      <article class="strength-card">
+        <span class="strength-badge">Trust 03</span>
+        <div class="ico">{IC_REPORT}</div>
+        <b>정밀 보고서</b>
+        <span class="lb">사용 장비 · 측정 시간 · 점검 항목</span>
+        <p>TSCM·포렌식·가상자산·기업 리스크 4개 영역을 한 창구에서 진행합니다.</p>
+      </article>
+    </div>
   </div>
 </section>
 
