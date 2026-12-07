@@ -446,7 +446,7 @@ body{padding-bottom:0}
   .nav-toggle{display:flex}
   .header-inner{height:68px}
   .hero-inner{grid-template-columns:1fr;gap:44px;padding:50px 0 92px}
-  .hero-photo{background-position:70% 28%;opacity:.4}
+  .hero-photo{background-position:74% 30%;opacity:.3}
   .report-card{max-width:520px;transform:none}
   .hero-def{max-width:none}
   .hero-lead{max-width:none}
