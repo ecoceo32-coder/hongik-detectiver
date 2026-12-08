@@ -44,6 +44,7 @@ git add -A && git commit -m "문구 수정" && git push
 - 폼 필드: `이름`·`전화번호`·`이메일`(클라이언트 검증), 허니팟 `_gotcha`, 숨은 `subject`·`email`(회신주소)·`_next`(thanks/)·`유입경로`.
 - `assets/js/main.js`가 `fetch` POST(`Accept: application/json`)로 보내고 성공 응답(`{"ok":true}`)이면 `/thanks/`로 이동합니다. 실패하면 폼 아래에 오류 문구를 보여 주고 다시 누를 수 있게 둡니다(두 번째 시도는 브라우저 기본 전송 → `_next`).
 - 폼 ID는 공개 값이라 소스에 그대로 있어도 됩니다.
+- 숨은 `_next`(thanks/)는 자바스크립트가 없을 때의 이동 주소입니다. Formspree 무료 플랜은 커스텀 리다이렉트를 유료 기능으로 두므로 이 값이 무시될 수 있습니다(JS가 켜진 방문자는 `main.js`가 `/thanks/`로 이동).
 - 로컬 폼 검사: `python3 _tools/test_form_formspree.py`
 - 신청자 확인 메일은 예약 작업 `scheduled-actions/💌-홍익탐정-상담-접수-확인-메일/`이 접수 알림(`from:noreply@formspree.io`, 제목 `[홍익탐정]`)을 감지해 발송합니다.
 
