@@ -561,7 +561,7 @@ HOME_BODY = f"""
     <div class="form-card">
       <h3>상담 신청</h3>
       <p class="form-sub">아래 세 가지만 적어 주세요. 영업일 기준으로 담당자가 연락드립니다.</p>
-      <form data-consult action="https://formsubmit.co/ecoceo32@gmail.com" method="POST" novalidate>
+      <form data-consult action="https://formspree.io/f/xkjbgzaq" method="POST" novalidate>
         <div class="field">
           <label for="name">이름</label>
           <input id="name" name="이름" type="text" placeholder="성함" autocomplete="name" required>
@@ -574,12 +574,9 @@ HOME_BODY = f"""
           <label for="email">이메일</label>
           <input id="email" name="이메일" type="email" placeholder="name@example.com" autocomplete="email" required>
         </div>
-        <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
-        <input type="hidden" name="_subject" value="[홍익탐정] 홈페이지 상담 신청이 접수되었습니다">
-        <input type="hidden" name="_template" value="table">
-        <input type="hidden" name="_captcha" value="false">
-        <input type="hidden" name="_cc" value="hidt@hidt.co.kr">
-        <input type="hidden" name="_replyto" value="">
+        <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <input type="hidden" name="subject" value="[홍익탐정] 홈페이지 상담 신청이 접수되었습니다">
+        <input type="hidden" name="email" value="">
         <input type="hidden" name="_next" value="https://ecoceo32-coder.github.io/hongik-detectiver/thanks/">
         <input type="hidden" name="유입경로" value="">
         <button class="btn btn-primary btn-lg" type="submit">상담 신청하기</button>
