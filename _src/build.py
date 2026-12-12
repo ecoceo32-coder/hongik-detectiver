@@ -15,7 +15,7 @@ import home
 from framework import LEGAL, SITE, page
 
 OUT = Path(__file__).resolve().parent.parent
-TODAY = "2026-12-04"
+TODAY = "2026-12-13"
 PAGES = []
 
 
@@ -319,8 +319,8 @@ NOTFOUND = """
     <h1 style="font-size:36px;letter-spacing:-0.03em">페이지를 찾을 수 없습니다</h1>
     <p style="color:var(--muted);margin-top:14px">주소가 바뀌었거나 삭제된 페이지입니다.</p>
     <div class="hero-actions" style="justify-content:center;margin-top:26px">
-      <a class="btn btn-primary" href="/hongik-detectiver/">홈으로</a>
-      <a class="btn btn-ghost" href="/hongik-detectiver/blog/">블로그</a>
+      <a class="btn btn-primary" href="/">홈으로</a>
+      <a class="btn btn-ghost" href="/blog/">블로그</a>
     </div>
   </div>
 </section>
@@ -329,7 +329,7 @@ NOTFOUND = """
 write(
     "404.html",
     page(
-        "/hongik-detectiver/",
+        "/",
         title="페이지를 찾을 수 없습니다 | 홍익탐정",
         desc="요청한 페이지를 찾을 수 없습니다.",
         path="/404.html",

@@ -577,7 +577,7 @@ HOME_BODY = f"""
         <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
         <input type="hidden" name="subject" value="[홍익탐정] 홈페이지 상담 신청이 접수되었습니다">
         <input type="hidden" name="email" value="">
-        <input type="hidden" name="_next" value="https://ecoceo32-coder.github.io/hongik-detectiver/thanks/">
+        <input type="hidden" name="_next" value="https://detec24.kr/thanks/">
         <input type="hidden" name="유입경로" value="">
         <button class="btn btn-primary btn-lg" type="submit">상담 신청하기</button>
         <p class="form-note">상담 접수를 위해 이름·전화번호·이메일을 수집하며, 상담 목적으로만 사용합니다. 자세한 내용은 <a href="{{P}}privacy/">개인정보처리방침</a>을 확인해 주세요.</p>

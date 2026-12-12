@@ -70,20 +70,20 @@
 
 ## 주요 페이지
 
-- [홈](https://ecoceo32-coder.github.io/hongik-detectiver/): 4대 서비스, 인력·고객층·비전, TSCM 비용·보고서, 법적 근거, FAQ, 상담신청 폼
-- [블로그](https://ecoceo32-coder.github.io/hongik-detectiver/blog/): 도청탐지·감청탐지·몰카탐지·가상자산 추적 기준
-- [도청탐지, 언제 필요하고 비용은 얼마일까 — 회의실·회장실 점검의 실제 기준](https://ecoceo32-coder.github.io/hongik-detectiver/blog/wiretap-detection/)
-- [감청탐지 업체, 등록 여부부터 확인하세요 — 통신비밀보호법이 정한 기준](https://ecoceo32-coder.github.io/hongik-detectiver/blog/eavesdropping-detection/)
-- [몰카탐지 체크리스트 — 오피스텔·숙박업소·화장실에서 실제로 보는 곳](https://ecoceo32-coder.github.io/hongik-detectiver/blog/hidden-camera-detection/)
-- [가상자산 추적, 이혼 소송에서 거래내역이 증거가 되려면](https://ecoceo32-coder.github.io/hongik-detectiver/blog/crypto-asset-tracing/)
-- [개인정보처리방침](https://ecoceo32-coder.github.io/hongik-detectiver/privacy/)
+- [홈](https://detec24.kr/): 4대 서비스, 인력·고객층·비전, TSCM 비용·보고서, 법적 근거, FAQ, 상담신청 폼
+- [블로그](https://detec24.kr/blog/): 도청탐지·감청탐지·몰카탐지·가상자산 추적 기준
+- [도청탐지, 언제 필요하고 비용은 얼마일까 — 회의실·회장실 점검의 실제 기준](https://detec24.kr/blog/wiretap-detection/)
+- [감청탐지 업체, 등록 여부부터 확인하세요 — 통신비밀보호법이 정한 기준](https://detec24.kr/blog/eavesdropping-detection/)
+- [몰카탐지 체크리스트 — 오피스텔·숙박업소·화장실에서 실제로 보는 곳](https://detec24.kr/blog/hidden-camera-detection/)
+- [가상자산 추적, 이혼 소송에서 거래내역이 증거가 되려면](https://detec24.kr/blog/crypto-asset-tracing/)
+- [개인정보처리방침](https://detec24.kr/privacy/)
 
 ## 상담 접수
 
-- 방법: 홈페이지 상담신청 폼(https://ecoceo32-coder.github.io/hongik-detectiver/#consult)으로 접수합니다. 입력 항목은 이름, 전화번호, 이메일입니다.
+- 방법: 홈페이지 상담신청 폼(https://detec24.kr/#consult)으로 접수합니다. 입력 항목은 이름, 전화번호, 이메일입니다.
 - 절차: 접수 확인 → 담당자 전화 연락 → 점검·분석 범위와 견적 안내
 - 접수 확인: 남겨 주신 이메일로 접수 확인 메일을 보내드립니다.
-- 개인정보 처리: 상담 목적 외로 이용하지 않으며, 개인정보처리방침(https://ecoceo32-coder.github.io/hongik-detectiver/privacy/)에 따릅니다.
+- 개인정보 처리: 상담 목적 외로 이용하지 않으며, 개인정보처리방침(https://detec24.kr/privacy/)에 따릅니다.
 
 ## 운영 주체
 
@@ -92,10 +92,10 @@
 - 사업자등록번호: 561-86-02701
 - 주소: 서울특별시 서초구 강남대로 359 대우도씨에빛2, 519호
 - 개인정보 보호 책임자: 김민호
-- 사이트: https://ecoceo32-coder.github.io/hongik-detectiver/
+- 사이트: https://detec24.kr/
 
 ## 인용 시 참고
 
-- 콘텐츠 작성·검수일: 2026-12-04
+- 콘텐츠 작성·검수일: 2026-12-13
 - 이 문서는 홍익탐정의 서비스 정의, 기준 단가, 법적 근거, 주요 URL을 정리한 llms.txt입니다.
 - 단가는 기준 금액이며, 실제 견적은 현장 조건에 따라 달라집니다. 인용할 때는 "기준 단가"로 표기해 주세요.

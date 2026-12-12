@@ -1,7 +1,7 @@
 # 홍익탐정 — 탐정법인홍익 홈페이지
 
 정적 사이트입니다. `main` 브랜치에 푸시하면 GitHub Pages가 그대로 게시합니다.
-(주소: https://ecoceo32-coder.github.io/hongik-detectiver/)
+(주소: https://detec24.kr/)
 
 ## 구성
 

@@ -1,6 +1,6 @@
 """홍익탐정 홈페이지 공통 틀 — head / header / footer / 페이지 조립."""
 
-SITE = "https://ecoceo32-coder.github.io/hongik-detectiver"
+SITE = "https://detec24.kr"
 BRAND = "탐정법인 홍익"
 LEGAL = {
     "name": "주식회사 탐정법인홍익",
