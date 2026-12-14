@@ -561,7 +561,7 @@ HOME_BODY = f"""
     <div class="form-card">
       <h3>상담 신청</h3>
       <p class="form-sub">아래 세 가지만 적어 주세요. 영업일 기준으로 담당자가 연락드립니다.</p>
-      <form data-consult action="https://formspree.io/f/xkjbgzaq" method="POST" novalidate>
+      <form data-consult action="https://script.google.com/macros/s/AKfycbzUdCHz-QzJ_j--yq1klr6GLsvODcN6lSFvLZ2AtEyr4Tjj36pgZISmFRJFI0fgggoC/exec" method="POST" novalidate>
         <div class="field">
           <label for="name">이름</label>
           <input id="name" name="이름" type="text" placeholder="성함" autocomplete="name" required>
@@ -577,6 +577,8 @@ HOME_BODY = f"""
         <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
         <input type="hidden" name="subject" value="[홍익탐정] 홈페이지 상담 신청이 접수되었습니다">
         <input type="hidden" name="email" value="">
+        <input type="hidden" name="site" value="hongik">
+        <input type="hidden" name="form" value="상담 신청">
         <input type="hidden" name="_next" value="https://detec24.kr/thanks/">
         <input type="hidden" name="유입경로" value="">
         <button class="btn btn-primary btn-lg" type="submit">상담 신청하기</button>

@@ -128,7 +128,8 @@ def footer(p):
   </div>
 </footer>
 <a class="sticky-cta" href="{p}#consult"><span class="btn btn-primary">상담신청 — 이름·전화번호·이메일</span></a>
-<script src="{p}assets/js/main.js?v=20261204b" defer></script>"""
+<script src="{p}assets/js/intake.js?v=20261214a" defer></script>
+<script src="{p}assets/js/main.js?v=20261214a" defer></script>"""
 
 
 def organization_jsonld():
