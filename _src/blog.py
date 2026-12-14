@@ -37,7 +37,25 @@ POSTS = [
         "date": "2026-12-03",
         "read": "약 7분",
     },
+    {
+        "slug": "deleted-data-recovery",
+        "tag": "디지털 포렌식",
+        "title": "지운 사진·카톡, 정말 사라졌을까 — 복구 성공을 가르는 세 가지 조건",
+        "desc": "삭제한 파일이 남는 위치와 덮어쓰기·TRIM의 차이, 기기별 복구 가능성 비교표, 복구 절차와 증거 보전 요건, 비용이 갈리는 기준까지 디지털 포렌식·복구 실무를 정리했습니다.",
+        "date": "2026-12-14",
+        "read": "약 8분",
+    },
 ]
+
+
+def _dot_date(iso):
+    y, m, d = iso.split("-")
+    return f"{y}.{m}.{d}"
+
+
+def _kr_date(iso):
+    y, m, d = iso.split("-")
+    return f"{y}. {int(m)}. {int(d)}"
 
 
 def blog_index_body(p):
@@ -48,7 +66,7 @@ def blog_index_body(p):
         <div class="post-body">
           <h3>{post['title']}</h3>
           <p>{post['desc']}</p>
-          <div class="post-meta"><span>2026.12.03</span><span>{post['read']}</span></div>
+          <div class="post-meta"><span>{_dot_date(post['date'])}</span><span>{post['read']}</span></div>
         </div>
       </a>""")
     return f"""
@@ -57,7 +75,7 @@ def blog_index_body(p):
     <div class="crumb"><a href="{p}">홈</a><span>›</span><span>블로그</span></div>
     <h1>홍익탐정 블로그</h1>
     <p class="lead">도청·감청·몰래카메라 탐지와 디지털 포렌식, 가상자산 추적을 의뢰하기 전에 확인해야 할 기준을 정리합니다. 현장에서 실제로 확인하는 항목과 비용 산정 방식, 보고서에 담기는 내용을 그대로 적었습니다.</p>
-    <div class="meta"><span class="tag">도청탐지</span><span class="tag">감청탐지</span><span class="tag">몰카탐지</span><span class="tag">가상자산 추적</span></div>
+    <div class="meta"><span class="tag">도청탐지</span><span class="tag">감청탐지</span><span class="tag">몰카탐지</span><span class="tag">가상자산 추적</span><span class="tag">디지털 포렌식</span></div>
   </div>
 </section>
 
@@ -94,7 +112,7 @@ def article_shell(p, post, body, faqs, related):
       <div class="article-tags"><a href="{p}blog/">{post['tag']}</a></div>
       <h1>{post['title']}</h1>
       <p class="lead" style="margin-top:18px;font-size:17.5px;color:#4a5568">{post['desc']}</p>
-      <div class="article-meta"><span>2026. 12. 03</span><span>탐정법인 홍익</span><span>{post['read']}</span></div>
+      <div class="article-meta"><span>{_kr_date(post['date'])}</span><span>탐정법인 홍익</span><span>{post['read']}</span></div>
     </div>
   </div>
 </section>

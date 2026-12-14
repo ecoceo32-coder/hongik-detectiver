@@ -71,11 +71,12 @@
 ## 주요 페이지
 
 - [홈](https://detec24.kr/): 4대 서비스, 인력·고객층·비전, TSCM 비용·보고서, 법적 근거, FAQ, 상담신청 폼
-- [블로그](https://detec24.kr/blog/): 도청탐지·감청탐지·몰카탐지·가상자산 추적 기준
+- [블로그](https://detec24.kr/blog/): 도청탐지·감청탐지·몰카탐지·가상자산 추적·디지털 포렌식 기준
 - [도청탐지, 언제 필요하고 비용은 얼마일까 — 회의실·회장실 점검의 실제 기준](https://detec24.kr/blog/wiretap-detection/)
 - [감청탐지 업체, 등록 여부부터 확인하세요 — 통신비밀보호법이 정한 기준](https://detec24.kr/blog/eavesdropping-detection/)
 - [몰카탐지 체크리스트 — 오피스텔·숙박업소·화장실에서 실제로 보는 곳](https://detec24.kr/blog/hidden-camera-detection/)
 - [가상자산 추적, 이혼 소송에서 거래내역이 증거가 되려면](https://detec24.kr/blog/crypto-asset-tracing/)
+- [지운 사진·카톡, 정말 사라졌을까 — 복구 성공을 가르는 세 가지 조건](https://detec24.kr/blog/deleted-data-recovery/)
 - [개인정보처리방침](https://detec24.kr/privacy/)
 
 ## 상담 접수
@@ -96,6 +97,6 @@
 
 ## 인용 시 참고
 
-- 콘텐츠 작성·검수일: 2026-12-13
+- 콘텐츠 작성·검수일: 2026-12-14
 - 이 문서는 홍익탐정의 서비스 정의, 기준 단가, 법적 근거, 주요 URL을 정리한 llms.txt입니다.
 - 단가는 기준 금액이며, 실제 견적은 현장 조건에 따라 달라집니다. 인용할 때는 "기준 단가"로 표기해 주세요.

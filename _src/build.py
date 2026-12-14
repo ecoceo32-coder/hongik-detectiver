@@ -15,7 +15,7 @@ import home
 from framework import LEGAL, SITE, page
 
 OUT = Path(__file__).resolve().parent.parent
-TODAY = "2026-12-13"
+TODAY = "2026-12-14"
 PAGES = []
 
 
@@ -150,6 +150,8 @@ ARTICLES = [
      "몰카탐지, 몰래카메라 탐지, 숙박업소 몰카, 오피스텔 몰카 점검, 몰카탐지 체크리스트"),
     (blog.POSTS[3], blog2.A4, blog2.A4_FAQ, ["wiretap-detection", "hidden-camera-detection"],
      "가상자산 추적, 가상자산 회수, 업비트 거래내역 분석, 이혼 소송 가상자산, 성공보수"),
+    (blog.POSTS[4], blog2.A5, blog2.A5_FAQ, ["crypto-asset-tracing", "hidden-camera-detection", "wiretap-detection"],
+     "디지털 포렌식, 데이터 복구, 삭제 파일 복구, 휴대폰 복구, 침수 데이터 복구, 디지털 증거"),
 ]
 BY_SLUG = {p["slug"]: p for p in blog.POSTS}
 
@@ -439,11 +441,12 @@ LLMS = f"""# 홍익탐정 (탐정법인 홍익)
 ## 주요 페이지
 
 - [홈]({u("/")}): 4대 서비스, 인력·고객층·비전, TSCM 비용·보고서, 법적 근거, FAQ, 상담신청 폼
-- [블로그]({u("/blog/")}): 도청탐지·감청탐지·몰카탐지·가상자산 추적 기준
+- [블로그]({u("/blog/")}): 도청탐지·감청탐지·몰카탐지·가상자산 추적·디지털 포렌식 기준
 - [도청탐지, 언제 필요하고 비용은 얼마일까 — 회의실·회장실 점검의 실제 기준]({u("/blog/wiretap-detection/")})
 - [감청탐지 업체, 등록 여부부터 확인하세요 — 통신비밀보호법이 정한 기준]({u("/blog/eavesdropping-detection/")})
 - [몰카탐지 체크리스트 — 오피스텔·숙박업소·화장실에서 실제로 보는 곳]({u("/blog/hidden-camera-detection/")})
 - [가상자산 추적, 이혼 소송에서 거래내역이 증거가 되려면]({u("/blog/crypto-asset-tracing/")})
+- [지운 사진·카톡, 정말 사라졌을까 — 복구 성공을 가르는 세 가지 조건]({u("/blog/deleted-data-recovery/")})
 - [개인정보처리방침]({u("/privacy/")})
 
 ## 상담 접수

@@ -6,7 +6,7 @@
     <atom:link href="https://detec24.kr/feed.xml" rel="self" type="application/rss+xml" />
     <description>도청탐지·감청탐지·몰카탐지와 가상자산 추적을 의뢰하기 전에 확인해야 할 기준. 점검 절차, 사용 장비, 비용 산정 방식, 보고서 구성, 법적 근거를 정리한 홍익탐정 블로그입니다.</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 14 Dec 2026 09:54:41 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 10:37:29 +0900</lastBuildDate>
     <generator>Hongik Detective static site</generator>
     <copyright>© 2026 주식회사 탐정법인홍익. All rights reserved.</copyright>
     <item>
@@ -40,6 +40,14 @@
       <pubDate>Thu, 03 Dec 2026 09:00:00 +0900</pubDate>
       <category>가상자산 추적</category>
       <description>지갑과 트랜잭션은 무엇을 남기고 무엇을 남기지 않는지, 업비트 거래내역 약 70페이지 분석 사례, 증거 요건과 회수·성공보수 구조를 정리했습니다.</description>
+    </item>
+    <item>
+      <title>지운 사진·카톡, 정말 사라졌을까 — 복구 성공을 가르는 세 가지 조건</title>
+      <link>https://detec24.kr/blog/deleted-data-recovery/</link>
+      <guid isPermaLink="true">https://detec24.kr/blog/deleted-data-recovery/</guid>
+      <pubDate>Mon, 14 Dec 2026 09:00:00 +0900</pubDate>
+      <category>디지털 포렌식</category>
+      <description>삭제한 파일이 남는 위치와 덮어쓰기·TRIM의 차이, 기기별 복구 가능성 비교표, 복구 절차와 증거 보전 요건, 비용이 갈리는 기준까지 디지털 포렌식·복구 실무를 정리했습니다.</description>
     </item>
   </channel>
 </rss>

@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>지운 사진·카톡, 정말 사라졌을까 — 복구 성공을 가르는 세 가지 조건 | 홍익탐정</title>
+<meta name="description" content="삭제한 파일이 남는 위치와 덮어쓰기·TRIM의 차이, 기기별 복구 가능성 비교표, 복구 절차와 증거 보전 요건, 비용이 갈리는 기준까지 디지털 포렌식·복구 실무를 정리했습니다.">
+<meta name="keywords" content="디지털 포렌식, 데이터 복구, 삭제 파일 복구, 휴대폰 복구, 침수 데이터 복구, 디지털 증거">
+<meta name="author" content="주식회사 탐정법인홍익">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://detec24.kr/blog/deleted-data-recovery/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="홍익탐정 | 탐정법인 홍익">
+<meta property="og:title" content="지운 사진·카톡, 정말 사라졌을까 — 복구 성공을 가르는 세 가지 조건 | 홍익탐정">
+<meta property="og:description" content="삭제한 파일이 남는 위치와 덮어쓰기·TRIM의 차이, 기기별 복구 가능성 비교표, 복구 절차와 증거 보전 요건, 비용이 갈리는 기준까지 디지털 포렌식·복구 실무를 정리했습니다.">
+<meta property="og:url" content="https://detec24.kr/blog/deleted-data-recovery/">
+<meta property="og:image" content="https://detec24.kr/assets/img/logo-navy-2x.png">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0d1a30">
+<link rel="icon" href="../../assets/img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="홍익탐정 블로그" href="https://detec24.kr/feed.xml">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="../../assets/css/style.css?v=20261207g">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://detec24.kr/blog/deleted-data-recovery/#article",
+      "headline": "지운 사진·카톡, 정말 사라졌을까 — 복구 성공을 가르는 세 가지 조건",
+      "description": "삭제한 파일이 남는 위치와 덮어쓰기·TRIM의 차이, 기기별 복구 가능성 비교표, 복구 절차와 증거 보전 요건, 비용이 갈리는 기준까지 디지털 포렌식·복구 실무를 정리했습니다.",
+      "datePublished": "2026-12-14",
+      "dateModified": "2026-12-14",
+      "inLanguage": "ko-KR",
+      "articleSection": "디지털 포렌식",
+      "keywords": "디지털 포렌식, 데이터 복구, 삭제 파일 복구, 휴대폰 복구, 침수 데이터 복구, 디지털 증거",
+      "mainEntityOfPage": "https://detec24.kr/blog/deleted-data-recovery/",
+      "author": {
+        "@id": "https://detec24.kr/#organization"
+      },
+      "publisher": {
+        "@id": "https://detec24.kr/#organization"
+      },
+      "image": "https://detec24.kr/assets/img/logo-navy-2x.png"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "홈",
+          "item": "https://detec24.kr/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "블로그",
+          "item": "https://detec24.kr/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "디지털 포렌식",
+          "item": "https://detec24.kr/blog/deleted-data-recovery/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "삭제하고 며칠이 지나면 복구가 안 되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "지난 시간보다 덮어쓴 양이 기준입니다. 거의 쓰지 않은 기기라면 시간이 지나도 남아 있을 수 있고, 사진을 많이 찍고 앱을 설치한 기기는 하루 만에 사라질 수 있습니다. SSD는 TRIM이 실행되면 시간과 무관하게 어려워집니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "액정이 깨져 화면이 안 보이는데 데이터를 살릴 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "저장매체가 정상이라면 화면 없이 데이터를 추출할 수 있습니다. 다만 잠금이 걸려 있으면 해제가 필요하고, 기기 종류에 따라 접근 방식이 달라집니다. 진단에서 가능 여부를 먼저 확인합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "공장 초기화한 휴대폰도 복구되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "최신 스마트폰은 저장 전체가 암호화되어 있어 초기화 과정에서 암호 키가 폐기되므로 복구가 사실상 어렵습니다. 클라우드 백업, PC 백업, 계정에 남은 자료를 먼저 확인하는 편이 현실적입니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "복구한 파일이 법정에서 증거로 인정되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "인정 여부는 법원이 판단합니다. 다만 추출 시점, 사용 도구, 해시값, 보관 경로가 기록되어 있으면 사실관계를 설명하기 쉬워집니다. 그 기록이 없으면 파일이 있어도 활용이 어렵습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "가족이나 배우자의 휴대폰 복구도 의뢰할 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "소유자의 동의가 있거나 법원의 절차를 거친 경우에 진행할 수 있습니다. 동의 없는 접근은 형사 문제가 될 수 있어, 먼저 법적 근거를 확인합니다."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 바로가기</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../../" aria-label="홍익탐정 홈으로">
+      <img src="../../assets/img/logo-navy-2x.png" alt="탐정법인 홍익 로고" width="74" height="44">
+      <span class="brand-text"><b>탐정법인 홍익</b><span>TSCM · Forensics</span></span>
+    </a>
+    <nav class="nav" aria-label="주요 메뉴">
+        <a href="../../#services">4대 서비스</a>
+        <a href="../../#team">인력·고객</a>
+        <a href="../../#tscm">TSCM 기준·FAQ</a>
+        <a href="../../blog/" class="active">블로그</a>
+    </nav>
+    <div class="header-cta"><a class="btn btn-primary btn-header" href="../../#consult">상담신청</a></div>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="메뉴 열기"><span></span></button>
+  </div>
+  <nav class="mobile-nav" id="mobile-nav" aria-label="모바일 메뉴">
+      <ul>
+        <li><a href="../../#services">4대 서비스</a></li>
+        <li><a href="../../#team">인력·고객</a></li>
+        <li><a href="../../#tscm">TSCM 기준·FAQ</a></li>
+        <li><a href="../../blog/">블로그</a></li>
+        <li><a href="../../#consult" class="mob-cta" style="border:0;padding:0"><span class="btn btn-primary" style="width:100%;margin-top:16px">상담신청</span></a></li>
+      </ul>
+  </nav>
+</header>
+<main id="main">
+
+<section class="page-hero">
+  <div class="wrap">
+    <div class="crumb"><a href="../../">홈</a><span>›</span><a href="../../blog/">블로그</a><span>›</span><span>디지털 포렌식</span></div>
+    <div class="article-head">
+      <div class="article-tags"><a href="../../blog/">디지털 포렌식</a></div>
+      <h1>지운 사진·카톡, 정말 사라졌을까 — 복구 성공을 가르는 세 가지 조건</h1>
+      <p class="lead" style="margin-top:18px;font-size:17.5px;color:#4a5568">삭제한 파일이 남는 위치와 덮어쓰기·TRIM의 차이, 기기별 복구 가능성 비교표, 복구 절차와 증거 보전 요건, 비용이 갈리는 기준까지 디지털 포렌식·복구 실무를 정리했습니다.</p>
+      <div class="article-meta"><span>2026. 12. 14</span><span>탐정법인 홍익</span><span>약 8분</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec-sm">
+  <div class="wrap">
+    <article class="prose">
+
+<p class="lead">삭제는 파일을 없애는 일이 아니라, <strong>파일이 있다는 표시를 지우는 일</strong>입니다. 사진을 지우고 앱을 설치하고 다시 촬영하는 동안 그 자리는 새 데이터로 덮입니다. 복구의 성패는 “얼마나 지났는가”보다 <strong>그 자리가 덮였는가</strong>로 갈립니다.</p>
+
+<div class="notice">
+  <strong>핵심 요약.</strong> 삭제한 파일은 저장매체에 남아 있지만, 같은 영역에 새 데이터가 기록되거나 SSD의 TRIM이 실행되면 사라집니다. 최신 스마트폰은 저장 전체가 암호화되어 있어 공장 초기화 후에는 복구가 사실상 어렵습니다. 복구는 원본을 건드리지 않고 사본(이미지)을 떠서 진행하며, 증거로 쓰려면 추출 시점과 해시값을 남겨야 합니다.
+</div>
+
+<h2>지운 파일은 실제로 어디에 남나</h2>
+<p>저장매체는 파일을 “이름과 위치의 목록”으로 관리합니다. 사진 한 장을 지우면 실제 데이터를 지우는 대신 <strong>목록에서 그 항목을 지우고, 그 영역을 ‘빈 공간’으로 표시</strong>합니다. 데이터는 그대로 남아 있습니다.</p>
+<ul>
+  <li><strong>남아 있는 동안</strong> — 복구 도구가 목록에 없는 파일을 찾아냅니다. 파일 앞부분의 고유한 신호(시그니처)를 단서로 씁니다.</li>
+  <li><strong>덮이는 순간</strong> — 새 사진, 앱 설치, 운영체제 업데이트가 같은 영역에 기록되면 원본은 사라집니다. 복구율이 급격히 떨어지는 지점입니다.</li>
+  <li><strong>SSD·플래시 메모리</strong> — 삭제된 영역을 미리 비우는 TRIM 기능이 작동합니다. TRIM이 실행된 뒤에는 남은 조각으로 원본을 재구성하기 어렵습니다.</li>
+  <li><strong>스마트폰</strong> — 저장 전체가 암호화되어 있고, 암호 키는 기기 안의 보안 영역에 있습니다. 초기화는 이 키를 폐기하는 방식이라 데이터가 남아 있어도 읽을 수 없습니다.</li>
+</ul>
+<p>그래서 복구 의뢰에서 가장 먼저 드리는 안내는 “전원을 켜지 마세요, 새 파일을 저장하지 마세요”입니다. 그 한 가지가 결과를 바꾸는 경우가 적지 않습니다.</p>
+
+<h2>어떤 경우에 복구가 되고, 어떤 경우에 안 되나</h2>
+<p>아래는 현장에서 보이는 일반적인 경향입니다. 같은 증상이라도 기기 종류와 손상 범위에 따라 결과가 달라지므로, 단정이 아니라 상담 전에 참고할 기준으로 읽어 주세요.</p>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">상황</th><th scope="col">가능성(일반적 경향)</th><th scope="col">이유와 주의</th></tr></thead>
+    <tbody>
+      <tr><td>실수로 삭제한 직후</td><td>높음</td><td>데이터 영역이 남아 있습니다. 기기 사용을 멈추는 것이 가장 중요합니다.</td></tr>
+      <tr><td>삭제 후 계속 사용</td><td>조건부</td><td>덮어쓴 영역만큼 사라집니다. 남은 영역의 파일은 복구될 수 있습니다.</td></tr>
+      <tr><td>공장 초기화된 스마트폰</td><td>낮음</td><td>암호 키가 폐기됩니다. 클라우드·PC 백업 여부를 먼저 확인해야 합니다.</td></tr>
+      <tr><td>액정 파손·부팅 불가</td><td>조건부~높음</td><td>저장매체가 살아 있으면 화면 없이 데이터를 추출할 수 있습니다.</td></tr>
+      <tr><td>침수</td><td>조건부</td><td>전원을 넣는 순간 회로가 손상됩니다. 충전하지 말고 건조 상태로 접수해야 합니다.</td></tr>
+      <tr><td>낙하·충격으로 소리·인식 불가</td><td>낮음~조건부</td><td>HDD 헤드 손상은 일반 작업실에서 열면 상태가 나빠집니다. 물리 손상 전용 장비가 필요합니다.</td></tr>
+      <tr><td>SSD에서 삭제·TRIM 이후</td><td>낮음</td><td>컨트롤러가 영역을 비웁니다. 컨트롤러 고장은 칩 단위 추출로 접근합니다.</td></tr>
+      <tr><td>랜섬웨어·악성코드 암호화</td><td>조건부</td><td>암호화된 파일 자체의 복구는 어렵고, 그림자 복사본·백업·감염 전 흔적을 찾는 방식이 됩니다.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<h2>휴대폰·PC·노트북은 무엇이 다른가</h2>
+<p>같은 “복구”라도 접근 방식이 다릅니다. 기기 이름보다 <strong>저장매체의 종류와 암호화 여부</strong>가 결과를 가릅니다.</p>
+<ul>
+  <li><strong>스마트폰</strong> — 잠금이 걸린 상태에서는 접근 자체가 제한됩니다. 소유자 확인과 잠금 해제가 전제이고, 초기화된 기기는 키 폐기로 복구 대상이 아닙니다. 연락처·사진처럼 클라우드에 동기화된 항목은 계정에서 다시 받는 쪽이 빠른 경우도 많습니다.</li>
+  <li><strong>HDD(하드디스크)</strong> — 삭제 후 덮어쓰기 전까지 흔적이 남습니다. 물리 손상이 있으면 일반 사무실에서 열지 않고, 먼지가 통제된 환경에서 작업해야 합니다.</li>
+  <li><strong>SSD</strong> — 빠르지만 삭제된 영역을 비우는 구조입니다. 컨트롤러가 고장 나면 저장 칩을 분리해 읽는 방식(칩 오프)이 필요하고, 이 작업은 모델별 암호화 구조를 함께 다뤄야 합니다.</li>
+  <li><strong>노트북</strong> — 저장매체가 분리형인지 본체에 붙어 있는지에 따라 작업 난이도가 달라집니다. 최근 얇은 노트북은 저장 칩이 기판에 직접 붙어 있어 분리 작업이 필요합니다.</li>
+</ul>
+
+<h2>복구는 어떤 순서로 진행되나</h2>
+<ol>
+  <li><strong>접수·증상 확인</strong> — 어떤 기기에서 무엇이 사라졌는지, 그 뒤로 어떤 조작을 했는지 확인합니다. 이 단계에서 “더 쓰지 말 것”을 먼저 안내합니다.</li>
+  <li><strong>초기 진단</strong> — 저장매체 인식 여부, 물리 손상 여부, 암호화 여부를 확인합니다. 진단만으로 복구 가능성과 예상 작업 범위가 정리됩니다.</li>
+  <li><strong>원본 보전</strong> — 원본을 직접 고치지 않고 사본(이미지)을 떠서 작업합니다. 추출 시점과 해시값을 기록합니다.</li>
+  <li><strong>복구 작업</strong> — 파일 시스템 구조를 복원하고, 목록에 없는 파일은 시그니처 기반으로 찾아냅니다.</li>
+  <li><strong>검증</strong> — 복구된 파일을 열어 확인하고, 손상 여부와 미복구 항목을 정리합니다.</li>
+  <li><strong>보고·인계</strong> — 복구 목록, 미복구 사유, 작업에 사용한 방법을 정리해 전달하고, 원본과 사본의 보관·파기 방식을 정합니다.</li>
+</ol>
+<p>진행 중 “복구율 몇 퍼센트”를 먼저 약속하는 곳은 주의해서 보셔야 합니다. 같은 기기라도 덮어쓴 양에 따라 결과가 달라지므로, 진단 후 범위를 정하고 그 범위 안에서 결과를 보고하는 순서가 맞습니다.</p>
+
+<h2>디지털 증거로 쓰려면 무엇이 필요한가</h2>
+<p>복구와 증거 확보는 목적이 다릅니다. 파일을 살리는 것이 복구라면, 증거는 <strong>그 파일이 원본과 같고 중간에 바뀌지 않았다는 사실</strong>을 설명하는 일입니다.</p>
+<ul>
+  <li><strong>원본성</strong> — 어떤 기기에서, 누구의 동의로, 언제 추출했는지가 남아야 합니다.</li>
+  <li><strong>연속성</strong> — 접수부터 제출까지 보관·이동 경로가 기록되어야 합니다.</li>
+  <li><strong>무결성</strong> — 추출 직후의 해시값과 제출 시점의 해시값이 같아야 합니다.</li>
+  <li><strong>설명 가능성</strong> — 어떤 도구로 어떤 순서로 작업했는지 제3자가 따라갈 수 있어야 합니다.</li>
+</ul>
+<p>법정에서 증거로 인정되는지는 결국 법원의 판단입니다. 민간 영역에서 확인할 수 있는 범위와 수사기관의 권한은 다르고, 통신사실확인자료처럼 수사기관 절차를 거쳐야 하는 자료는 별도입니다. 민사 분쟁에서 자료를 정리해 두면 변호사가 주장을 세우는 데 필요한 사실관계가 분명해집니다.</p>
+<div class="notice">
+  <strong>타인 기기는 동의가 먼저입니다.</strong> 배우자·가족·직원의 기기나 계정이라도 소유자 동의 없이 접근해 자료를 꺼내는 행위는 정보통신망법 제48조, 통신비밀보호법 제3조 등에서 문제가 될 수 있습니다. 소송 중이라면 법원의 사실조회·문서제출 절차를 통해 확보하는 것이 안전합니다.
+</div>
+
+<h2>직접 복구 프로그램을 쓰면 어떻게 되나</h2>
+<p>무료·유료 복구 프로그램은 간단한 삭제에는 도움이 됩니다. 다만 설치 과정에서 저장매체에 데이터를 기록하기 때문에, 상태가 나쁜 기기에서는 결과를 악화시킬 수 있습니다.</p>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">구분</th><th scope="col">직접 프로그램 사용</th><th scope="col">전문 복구 의뢰</th></tr></thead>
+    <tbody>
+      <tr><td>적합한 상황</td><td>방금 지운 파일, 저장매체가 정상 동작</td><td>초기화·물리 손상·암호화·증거 목적</td></tr>
+      <tr><td>위험</td><td>설치·스캔 중 덮어쓰기, 손상 기기 악화</td><td>비용과 기간이 발생</td></tr>
+      <tr><td>결과 기록</td><td>남기기 어려움</td><td>작업 방법·해시·복구 목록 문서화</td></tr>
+      <tr><td>증거 활용</td><td>어려움</td><td>무결성·연속성 자료로 활용 가능</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>지금 당장 하지 말아야 할 일은 분명합니다. <strong>재부팅, 복구 앱 설치, 새 파일 저장, 침수 기기 충전</strong>입니다. 이 네 가지를 피하는 것만으로도 남은 가능성이 달라집니다.</p>
+
+<h2>비용과 기간은 무엇으로 정해지나</h2>
+<p>복구 견적은 <strong>기기 종류, 손상 정도, 데이터 종류, 작업 난이도, 증거 보고서 필요 여부</strong>로 정해집니다. 같은 “사진 복구”라도 저장매체가 정상인지, 칩을 분리해야 하는지에 따라 작업 범위가 달라집니다.</p>
+<ul>
+  <li><strong>진단 단계</strong> — 가능성과 범위를 먼저 확인하고, 진행 여부를 정합니다.</li>
+  <li><strong>진행 결정</strong> — 작업 범위와 비용을 서면으로 확정한 뒤 시작합니다.</li>
+  <li><strong>기간</strong> — 단순 삭제는 짧고, 물리 손상·암호화 대응은 부품·장비 준비로 더 걸립니다.</li>
+</ul>
+<p>가상자산 회수처럼 성공보수 구조를 쓰는 영역과 달리, 복구는 작업 범위에 대한 견적을 기준으로 합니다. 조건은 상담에서 서면으로 확인하시길 권합니다.</p>
+
+<h2>정리</h2>
+<p>복구의 성패를 가르는 것은 세 가지입니다. <strong>그 자리가 덮였는지, 저장매체가 암호화·TRIM으로 비워졌는지, 원본을 건드리지 않고 사본으로 작업했는지.</strong> 사라진 뒤에 무엇을 하지 않았는지가 결과를 바꾸고, 남겨야 할 것이 있다면 그 과정이 문서로 남아야 합니다.</p>
+
+    </article>
+
+    <div class="author-box">
+      <div class="av">홍</div>
+      <div>
+        <b>탐정법인 홍익</b>
+        <p>TSCM(도청·감청·몰래카메라 탐지), 디지털 포렌식·복구, 가상자산 추적·회수, 기업 리스크 예방관리를 수행합니다. 점검 결과는 사용 장비와 측정 시간, 점검 항목을 담은 보고서로 제출합니다.</p>
+      </div>
+    </div>
+
+    <div class="author-box" style="display:block;max-width:760px">
+      <h3 style="font-size:17px;margin-bottom:14px">자주 묻는 질문</h3>
+      <div class="faq" style="border-top:0">
+      <details>
+        <summary><span class="q">Q.</span><span>삭제하고 며칠이 지나면 복구가 안 되나요?</span><span class="ind">+</span></summary>
+        <div class="a"><p>지난 시간보다 덮어쓴 양이 기준입니다. 거의 쓰지 않은 기기라면 시간이 지나도 남아 있을 수 있고, 사진을 많이 찍고 앱을 설치한 기기는 하루 만에 사라질 수 있습니다. SSD는 TRIM이 실행되면 시간과 무관하게 어려워집니다.</p></div>
+      </details>
+      <details>
+        <summary><span class="q">Q.</span><span>액정이 깨져 화면이 안 보이는데 데이터를 살릴 수 있나요?</span><span class="ind">+</span></summary>
+        <div class="a"><p>저장매체가 정상이라면 화면 없이 데이터를 추출할 수 있습니다. 다만 잠금이 걸려 있으면 해제가 필요하고, 기기 종류에 따라 접근 방식이 달라집니다. 진단에서 가능 여부를 먼저 확인합니다.</p></div>
+      </details>
+      <details>
+        <summary><span class="q">Q.</span><span>공장 초기화한 휴대폰도 복구되나요?</span><span class="ind">+</span></summary>
+        <div class="a"><p>최신 스마트폰은 저장 전체가 암호화되어 있어 초기화 과정에서 암호 키가 폐기되므로 복구가 사실상 어렵습니다. 클라우드 백업, PC 백업, 계정에 남은 자료를 먼저 확인하는 편이 현실적입니다.</p></div>
+      </details>
+      <details>
+        <summary><span class="q">Q.</span><span>복구한 파일이 법정에서 증거로 인정되나요?</span><span class="ind">+</span></summary>
+        <div class="a"><p>인정 여부는 법원이 판단합니다. 다만 추출 시점, 사용 도구, 해시값, 보관 경로가 기록되어 있으면 사실관계를 설명하기 쉬워집니다. 그 기록이 없으면 파일이 있어도 활용이 어렵습니다.</p></div>
+      </details>
+      <details>
+        <summary><span class="q">Q.</span><span>가족이나 배우자의 휴대폰 복구도 의뢰할 수 있나요?</span><span class="ind">+</span></summary>
+        <div class="a"><p>소유자의 동의가 있거나 법원의 절차를 거친 경우에 진행할 수 있습니다. 동의 없는 접근은 형사 문제가 될 수 있어, 먼저 법적 근거를 확인합니다.</p></div>
+      </details>
+      </div>
+    </div>
+
+    <div class="related">
+      <h3>이어서 읽을 글</h3>
+      <ul>
+      <li><a href="../../blog/crypto-asset-tracing/">가상자산 추적, 이혼 소송에서 거래내역이 증거가 되려면 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></li>
+      <li><a href="../../blog/hidden-camera-detection/">몰카탐지 체크리스트 — 오피스텔·숙박업소·화장실에서 실제로 보는 곳 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></li>
+      <li><a href="../../blog/wiretap-detection/">도청탐지, 언제 필요하고 비용은 얼마일까 — 회의실·회장실 점검의 실제 기준 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></li>
+      </ul>
+    </div>
+
+    <div class="center mt-32">
+      <a class="btn btn-primary btn-lg" href="../../#consult">상담 신청하기 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+      <p style="font-size:13.5px;color:var(--muted);margin-top:12px">이름·전화번호·이메일 세 가지만 남겨 주시면 담당자가 연락드립니다.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <img src="../../assets/img/logo-navy-2x.png" alt="탐정법인 홍익" width="68" height="40">
+        <p>도청·감청·몰래카메라 탐지(TSCM), 디지털 포렌식·복구, 가상자산 추적·회수, 기업 리스크 예방관리. 확인한 사실을 사용 장비와 측정 시간까지 담은 보고서로 정리합니다.</p>
+      </div>
+      <div class="footer-col">
+        <h4>서비스</h4>
+        <ul>
+          <li><a href="../../#service-forensic">디지털 포렌식·복구</a></li>
+          <li><a href="../../#service-tscm">TSCM 도청·몰카 탐지</a></li>
+          <li><a href="../../#service-crypto">가상자산 추적·회수</a></li>
+          <li><a href="../../#service-corporate">기업 리스크 예방관리</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>안내</h4>
+        <ul>
+          <li><a href="../../#tscm">TSCM 비용·보고서</a></li>
+          <li><a href="../../blog/">블로그</a></li>
+          <li><a href="../../#consult">상담신청</a></li>
+          <li><a href="../../privacy/">개인정보처리방침</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-legal">
+      <span><b>상호</b> 주식회사 탐정법인홍익</span>
+      <span><b>대표자</b> 최재경</span>
+      <span><b>사업자번호</b> 561-86-02701</span>
+      <span><b>주소</b> 서울특별시 서초구 강남대로 359 대우도씨에빛2, 519호</span>
+      <span><b>정보책임자</b> 김민호</span>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 주식회사 탐정법인홍익. All rights reserved.</span>
+      <span>본 사이트의 상담은 홈페이지 상담신청 폼으로만 접수됩니다.</span>
+    </div>
+  </div>
+</footer>
+<a class="sticky-cta" href="../../#consult"><span class="btn btn-primary">상담신청 — 이름·전화번호·이메일</span></a>
+<script src="../../assets/js/intake.js?v=20261214a" defer></script>
+<script src="../../assets/js/main.js?v=20261214a" defer></script>
+</body>
+</html>
