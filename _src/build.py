@@ -10,12 +10,13 @@ from pathlib import Path
 
 import blog
 import blog2
+import blog3
 import framework
 import home
 from framework import LEGAL, SITE, page
 
 OUT = Path(__file__).resolve().parent.parent
-TODAY = "2026-12-14"
+TODAY = "2026-12-17"
 PAGES = []
 
 
@@ -103,6 +104,7 @@ write(
         body=home_body,
         jsonld=ld(home_ld),
         active="",
+        extra_head='<meta name="naver-site-verification" content="62ca920085b0be2328dfacb186173f1d4f67a0d6">\n',
     ),
 )
 
@@ -111,10 +113,10 @@ write(
     "blog/index.html",
     page(
         "../",
-        title="블로그 | 도청탐지·감청탐지·몰카탐지·가상자산 추적 기준 — 홍익탐정",
-        desc="도청탐지·감청탐지·몰카탐지·가상자산 추적을 의뢰하기 전에 확인해야 할 기준. 점검 절차, 사용 장비, 비용 산정 방식, 보고서 구성, 법적 근거를 정리한 홍익탐정 블로그입니다.",
+        title="블로그 | 도청탐지·가상자산 추적·기업 리스크 점검 기준 — 홍익탐정",
+        desc="도청탐지·감청탐지·몰카탐지·가상자산 추적·디지털 포렌식·기업 리스크 예방 점검을 의뢰하기 전에 확인해야 할 기준. 점검 절차, 사용 장비, 비용 산정 방식, 보고서 구성, 법적 근거를 정리한 홍익탐정 블로그입니다.",
         path="/blog/",
-        keywords="도청탐지, 감청탐지, 몰카탐지, TSCM 비용, 가상자산 추적, 디지털 포렌식, 탐정법인홍익",
+        keywords="도청탐지, 감청탐지, 몰카탐지, TSCM 비용, 가상자산 추적, 디지털 포렌식, 기업 리스크, 내부 유출, 탐정법인홍익",
         body=blog.blog_index_body("../"),
         active="blog",
         jsonld=ld(
@@ -152,6 +154,8 @@ ARTICLES = [
      "가상자산 추적, 가상자산 회수, 업비트 거래내역 분석, 이혼 소송 가상자산, 성공보수"),
     (blog.POSTS[4], blog2.A5, blog2.A5_FAQ, ["crypto-asset-tracing", "hidden-camera-detection", "wiretap-detection"],
      "디지털 포렌식, 데이터 복구, 삭제 파일 복구, 휴대폰 복구, 침수 데이터 복구, 디지털 증거"),
+    (blog.POSTS[5], blog3.A6, blog3.A6_FAQ, ["deleted-data-recovery", "crypto-asset-tracing", "wiretap-detection"],
+     "기업 리스크 예방관리, 내부 유출, 퇴사자 반출, 횡령·배임 내부 조사, 산업기밀 유출, 영업비밀 보호, 내부감사, 디지털 포렌식"),
 ]
 BY_SLUG = {p["slug"]: p for p in blog.POSTS}
 
@@ -441,12 +445,13 @@ LLMS = f"""# 홍익탐정 (탐정법인 홍익)
 ## 주요 페이지
 
 - [홈]({u("/")}): 4대 서비스, 인력·고객층·비전, TSCM 비용·보고서, 법적 근거, FAQ, 상담신청 폼
-- [블로그]({u("/blog/")}): 도청탐지·감청탐지·몰카탐지·가상자산 추적·디지털 포렌식 기준
+- [블로그]({u("/blog/")}): 도청탐지·감청탐지·몰카탐지·가상자산 추적·디지털 포렌식·기업 리스크 기준
 - [도청탐지, 언제 필요하고 비용은 얼마일까 — 회의실·회장실 점검의 실제 기준]({u("/blog/wiretap-detection/")})
 - [감청탐지 업체, 등록 여부부터 확인하세요 — 통신비밀보호법이 정한 기준]({u("/blog/eavesdropping-detection/")})
 - [몰카탐지 체크리스트 — 오피스텔·숙박업소·화장실에서 실제로 보는 곳]({u("/blog/hidden-camera-detection/")})
 - [가상자산 추적, 이혼 소송에서 거래내역이 증거가 되려면]({u("/blog/crypto-asset-tracing/")})
 - [지운 사진·카톡, 정말 사라졌을까 — 복구 성공을 가르는 세 가지 조건]({u("/blog/deleted-data-recovery/")})
+- [퇴사 통보 다음 날, 파일은 이미 나갔다 — 내부 유출을 막는 합법 점검 5단계]({u("/blog/corporate-risk-prevention/")})
 - [개인정보처리방침]({u("/privacy/")})
 
 ## 상담 접수

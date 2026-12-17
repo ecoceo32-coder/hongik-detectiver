@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>퇴사 통보 다음 날, 파일은 이미 나갔다 — 내부 유출을 막는 합법 점검 5단계 | 홍익탐정</title>
+<meta name="description" content="퇴사자 반출, 내부 횡령, 산업기밀 유출은 사고 뒤 대응보다 사전 정비가 적게 듭니다. 회사가 볼 수 있는 범위(지급 기기·업무 시스템 기록)와 볼 수 없는 범위(개인 기기·개인 계정·통화), 퇴사 체크리스트와 점검 순서를 정리했습니다.">
+<meta name="keywords" content="기업 리스크 예방관리, 내부 유출, 퇴사자 반출, 횡령·배임 내부 조사, 산업기밀 유출, 영업비밀 보호, 내부감사, 디지털 포렌식">
+<meta name="author" content="주식회사 탐정법인홍익">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="canonical" href="https://detec24.kr/blog/corporate-risk-prevention/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="홍익탐정 | 탐정법인 홍익">
+<meta property="og:title" content="퇴사 통보 다음 날, 파일은 이미 나갔다 — 내부 유출을 막는 합법 점검 5단계 | 홍익탐정">
+<meta property="og:description" content="퇴사자 반출, 내부 횡령, 산업기밀 유출은 사고 뒤 대응보다 사전 정비가 적게 듭니다. 회사가 볼 수 있는 범위(지급 기기·업무 시스템 기록)와 볼 수 없는 범위(개인 기기·개인 계정·통화), 퇴사 체크리스트와 점검 순서를 정리했습니다.">
+<meta property="og:url" content="https://detec24.kr/blog/corporate-risk-prevention/">
+<meta property="og:image" content="https://detec24.kr/assets/img/logo-navy-2x.png">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#0d1a30">
+<link rel="icon" href="../../assets/img/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="홍익탐정 블로그" href="https://detec24.kr/feed.xml">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="../../assets/css/style.css?v=20261207g">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://detec24.kr/blog/corporate-risk-prevention/#article",
+      "headline": "퇴사 통보 다음 날, 파일은 이미 나갔다 — 내부 유출을 막는 합법 점검 5단계",
+      "description": "퇴사자 반출, 내부 횡령, 산업기밀 유출은 사고 뒤 대응보다 사전 정비가 적게 듭니다. 회사가 볼 수 있는 범위(지급 기기·업무 시스템 기록)와 볼 수 없는 범위(개인 기기·개인 계정·통화), 퇴사 체크리스트와 점검 순서를 정리했습니다.",
+      "datePublished": "2026-12-17",
+      "dateModified": "2026-12-17",
+      "inLanguage": "ko-KR",
+      "articleSection": "기업 리스크",
+      "keywords": "기업 리스크 예방관리, 내부 유출, 퇴사자 반출, 횡령·배임 내부 조사, 산업기밀 유출, 영업비밀 보호, 내부감사, 디지털 포렌식",
+      "mainEntityOfPage": "https://detec24.kr/blog/corporate-risk-prevention/",
+      "author": {
+        "@id": "https://detec24.kr/#organization"
+      },
+      "publisher": {
+        "@id": "https://detec24.kr/#organization"
+      },
+      "image": "https://detec24.kr/assets/img/logo-navy-2x.png"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "홈",
+          "item": "https://detec24.kr/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "블로그",
+          "item": "https://detec24.kr/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "기업 리스크",
+          "item": "https://detec24.kr/blog/corporate-risk-prevention/"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "퇴사한 직원의 회사 지급 노트북을 열어 봐도 되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "회사 자산이므로 반납 후 확인할 수 있습니다. 다만 취업규칙이나 정보보안서약서에 사용 기록 확인에 관한 조항이 있고, 입사 시 그 내용을 안내했다는 기록이 있어야 합니다. 개인이 구입한 기기는 소유자 동의가 필요합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "직원의 개인 메신저나 개인 메일을 확인할 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "원칙적으로 불가능합니다. 업무 자료가 오갔다는 의심이 있어도 계정의 소유자는 개인이며, 동의 없는 열람은 형사·민사 책임으로 이어질 수 있습니다. 수사가 필요하면 수사기관의 적법한 절차를 통해야 합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "사내 메신저 기록은 회사가 열람할 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "회사가 운영하는 시스템이라면 업무 목적 범위에서 확인할 수 있지만, 사전 고지와 목적의 정당성, 확인 범위 최소화가 전제입니다. 사적 대화까지 무제한으로 들여다보는 방식은 분쟁에서 불리해집니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "횡령 정황을 확인하면 바로 고소해야 하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "먼저 원본 보존과 사실관계 정리가 필요합니다. 자료를 정리하다 증거가 흐려지면 이후 절차가 어려워집니다. 고소·고발은 별개의 판단이므로, 노무·형사 쟁점을 함께 검토한 뒤 결정하는 편이 안전합니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "퇴사자에게 경업금지 약정을 받으면 유효한가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "직업 선택의 자유와 충돌하므로 기간·지역·업종이 합리적 범위 안에 있어야 하고, 대가를 정한 경우가 많습니다. 유효성은 개별 사안의 내용에 따라 법원이 판단하므로, 체결 전에 조항을 검토하는 것이 좋습니다."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 바로가기</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../../" aria-label="홍익탐정 홈으로">
+      <img src="../../assets/img/logo-navy-2x.png" alt="탐정법인 홍익 로고" width="74" height="44">
+      <span class="brand-text"><b>탐정법인 홍익</b><span>TSCM · Forensics</span></span>
+    </a>
+    <nav class="nav" aria-label="주요 메뉴">
+        <a href="../../#services">4대 서비스</a>
+        <a href="../../#team">인력·고객</a>
+        <a href="../../#tscm">TSCM 기준·FAQ</a>
+        <a href="../../blog/" class="active">블로그</a>
+    </nav>
+    <div class="header-cta"><a class="btn btn-primary btn-header" href="../../#consult">상담신청</a></div>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="메뉴 열기"><span></span></button>
+  </div>
+  <nav class="mobile-nav" id="mobile-nav" aria-label="모바일 메뉴">
+      <ul>
+        <li><a href="../../#services">4대 서비스</a></li>
+        <li><a href="../../#team">인력·고객</a></li>
+        <li><a href="../../#tscm">TSCM 기준·FAQ</a></li>
+        <li><a href="../../blog/">블로그</a></li>
+        <li><a href="../../#consult" class="mob-cta" style="border:0;padding:0"><span class="btn btn-primary" style="width:100%;margin-top:16px">상담신청</span></a></li>
+      </ul>
+  </nav>
+</header>
+<main id="main">
+
+<section class="page-hero">
+  <div class="wrap">
+    <div class="crumb"><a href="../../">홈</a><span>›</span><a href="../../blog/">블로그</a><span>›</span><span>기업 리스크</span></div>
+    <div class="article-head">
+      <div class="article-tags"><a href="../../blog/">기업 리스크</a></div>
+      <h1>퇴사 통보 다음 날, 파일은 이미 나갔다 — 내부 유출을 막는 합법 점검 5단계</h1>
+      <p class="lead" style="margin-top:18px;font-size:17.5px;color:#4a5568">퇴사자 반출, 내부 횡령, 산업기밀 유출은 사고 뒤 대응보다 사전 정비가 적게 듭니다. 회사가 볼 수 있는 범위(지급 기기·업무 시스템 기록)와 볼 수 없는 범위(개인 기기·개인 계정·통화), 퇴사 체크리스트와 점검 순서를 정리했습니다.</p>
+      <div class="article-meta"><span>2026. 12. 17</span><span>탐정법인 홍익</span><span>약 10분</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec-sm">
+  <div class="wrap">
+    <article class="prose">
+
+<p class="lead">내부에서 새는 일은 대개 <strong>퇴사 통보와 마지막 출근일 사이</strong>에 일어납니다. 권한은 아직 살아 있고, 인수인계를 이유로 파일을 정리한다고 말할 수 있고, 주변의 경계는 가장 느슨해져 있습니다. 그래서 사고를 막는 일은 “누가 나쁜 사람인가”를 찾는 일이 아니라, <strong>회사가 무엇을 볼 수 있고 무엇을 미리 정해 두었는가</strong>를 갖추는 일입니다.</p>
+
+<div class="notice">
+  <strong>핵심 요약.</strong> 기업 리스크 예방 점검은 사람·자산·정보 세 축에서 징후를 확인하는 절차이고, 그 범위는 회사가 소유·운영하는 자산(지급 기기, 업무 시스템, 출입 기록)과 사전에 고지한 규정 안으로 한정됩니다. 개인 기기·개인 계정·개인 통신은 소유자 동의나 법원·수사기관의 절차 없이는 볼 수 없습니다. 사고 뒤의 조사보다, 취업규칙·비밀유지약정·권한 회수 절차를 먼저 갖추는 편이 비용과 분쟁 모두에서 적게 듭니다.</div>
+
+<h2>기업 리스크 예방 점검이란 무엇을 확인하는 일인가</h2>
+<p>기업이 겪는 내부 리스크는 크게 세 갈래입니다. 자금이 빠지는 일(횡령·배임), 정보가 나가는 일(영업비밀·산업기술·고객 DB 유출), 사람 사이가 갈라지는 일(주주·경영권 분쟁)입니다. 겉으로 드러나는 모습은 다르지만, 확인해야 할 대상은 비슷합니다.</p>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">리스크 유형</th><th scope="col">현장에서 자주 보이는 형태</th><th scope="col">가장 먼저 확인할 것</th></tr></thead>
+    <tbody>
+      <tr><td><strong>횡령·배임</strong></td><td>거래처 계좌 변경 요청, 분할 결제, 재고 실사 차이, 법인카드 사용 패턴 변화</td><td>회계 전표와 계약·세금계산서의 대조, 결재 권한 이력</td></tr>
+      <tr><td><strong>영업비밀·고객정보 유출</strong></td><td>퇴사 전 대량 다운로드, 개인 메일로 자료 발송, USB 반입·반출</td><td>회사 업무 시스템의 접속·다운로드 기록, 지급 기기 반납 상태</td></tr>
+      <tr><td><strong>산업기술 유출</strong></td><td>도면·공정 자료의 외부 반출, 경쟁사 이직과 시점이 겹치는 움직임</td><td>문서 접근 이력, 비밀유지약정의 범위, 기술의 산업기술 해당 여부</td></tr>
+      <tr><td><strong>퇴사자 반출</strong></td><td>마지막 근무 주에 인수인계 명목의 자료 정리, 협업툴 공유 링크 생성</td><td>계정 회수 시점, 공유 링크·외부 초대 기록, 반납 체크리스트</td></tr>
+      <tr><td><strong>주주·경영권 분쟁</strong></td><td>이사회 자료·주주명부·계약서의 외부 유출, 내부 통신의 캡처 유포</td><td>문서 접근 권한, 배포 이력, 기존 계약의 정보 제공 조항</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>여기서 중요한 구분이 하나 있습니다. <strong>“사전 정비”와 “사후 확인”은 하는 일이 다릅니다.</strong> 사전 정비는 규정·권한·기록을 갖추는 일이고, 사후 확인은 징후가 있을 때 사실관계를 정리하는 일입니다. 사전 정비가 비어 있으면 사후 확인에서 볼 수 있는 것이 거의 남지 않습니다.</p>
+
+<h2>퇴사자에게서 무엇을 확인해야 하나?</h2>
+<p>퇴사는 리스크 관리에서 가장 통제하기 쉬운 지점입니다. 날짜가 정해져 있고, 회사가 요구할 수 있는 절차가 정해져 있기 때문입니다. 아래 항목을 <strong>퇴사 통보일과 마지막 근무일 사이</strong>에 순서대로 처리하세요.</p>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">시점</th><th scope="col">확인할 것</th><th scope="col">놓치면 생기는 일</th></tr></thead>
+    <tbody>
+      <tr><td>통보 직후</td><td>비밀유지·경업 의무 안내, 반출 금지 자료 목록 고지, 인수인계 범위 문서화</td><td>“몰랐다”는 주장의 여지를 남깁니다</td></tr>
+      <tr><td>근무 기간 중</td><td>대량 다운로드·외부 전송 기록 확인, 공유 링크 회수, 인쇄·출력 기록</td><td>마지막 주에 반출된 자료가 사라집니다</td></tr>
+      <tr><td>마지막 근무일</td><td>노트북·휴대폰·출입카드·문서 원본 반납, 계정 사용 중지, 저장매체 확인</td><td>반납 뒤에도 계정이 살아 있어 접속이 이어집니다</td></tr>
+      <tr><td>퇴사 후 24시간 내</td><td>사내 메일·클라우드·협업툴·ERP 권한 회수, 외부 공유 목록 정리, 비밀번호 변경</td><td>협업툴의 외부 공유 링크가 그대로 남습니다</td></tr>
+      <tr><td>퇴사 후 1주 내</td><td>반납 기기 초기화 또는 보관, 필요 시 사본(이미지) 확보, 인수인계 결과 확인</td><td>분쟁이 생겼을 때 확인할 원본이 없습니다</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>이 절차가 힘을 가지려면 <strong>사전에 문서로 정해져 있어야</strong> 합니다. 취업규칙과 정보보안서약서에 “회사가 지급한 기기와 회사가 운영하는 업무 시스템의 사용 기록은 업무 목적 범위에서 확인할 수 있다”는 내용이 있고, 입사 시 그 내용을 안내했다는 기록이 남아 있어야 합니다. 규정 없이 사후에 확인부터 하면, 확인 자체가 문제가 될 수 있습니다.</p>
+<p>한 가지 더. 반납받은 회사 지급 기기는 회사 자산이므로 초기화와 점검이 가능하지만, <strong>직원이 개인적으로 구입한 기기와 개인 계정</strong>은 다릅니다. 이 경계는 아래에서 따로 정리합니다.</p>
+
+<h2>내부 횡령·배임은 어떤 징후로 드러나나?</h2>
+<p>횡령은 갑자기 발견되지 않습니다. 대개 <strong>담당자 한 사람에게 권한이 오래 몰려 있는 구조</strong>에서, 작은 예외가 반복되다 커집니다. 다음은 상담에서 자주 나오는 징후입니다.</p>
+<ul>
+  <li><strong>결재 구조</strong> — 오랫동안 같은 사람이 기안과 승인을 함께 하거나, 휴가 때만 다른 사람이 결재합니다.</li>
+  <li><strong>거래처</strong> — 계좌 변경 요청이 메일 한 통으로 처리되고, 변경 이력이 정리되어 있지 않습니다.</li>
+  <li><strong>결제</strong> — 한도를 피하려고 금액을 나눠 결제한 흔적이 있습니다.</li>
+  <li><strong>재고·자산</strong> — 실사 수량과 장부 수량의 차이가 “작업 손실”로 반복 처리됩니다.</li>
+  <li><strong>법인카드</strong> — 사용처와 업무의 연결이 설명되지 않는 결제가 늘어납니다.</li>
+</ul>
+<p>확인 순서는 <strong>회사가 가진 자료 안에서</strong> 시작합니다. 전표, 계약서, 세금계산서, 통장 거래내역, 승인 이력, 재고 실사표를 서로 대조하면 사실관계의 상당 부분이 정리됩니다. 이 단계에서 필요한 것은 추측이 아니라 <strong>원본 보존</strong>입니다. 자료를 정리한다며 파일을 옮기거나 이름을 바꾸면, 나중에 설명할 근거가 흐려집니다.</p>
+<div class="notice">
+  <strong>금융거래 조회는 회사 권한 밖입니다.</strong> 임직원 개인의 계좌 거래내역은 금융실명거래 및 비밀보장에 관한 법률에 따라 명의인의 동의, 법원의 제출명령, 또는 수사기관의 영장 등 적법한 절차가 있어야 확인할 수 있습니다. 회사가 보유한 급여·정산 자료와 회사 계좌의 거래내역은 별개입니다. 이 구분을 모르고 진행하면 조사 자체가 위법이 될 수 있습니다.</div>
+
+<h2>산업기밀 유출, 어디까지가 합법적 확인인가?</h2>
+<p>기업 리스크 점검에서 가장 많이 다투는 지점입니다. 확인하고 싶은 대상이 <strong>회사의 것이면 볼 수 있고, 개인의 것이면 볼 수 없습니다.</strong> 기준을 표로 정리하면 다음과 같습니다.</p>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">확인 대상</th><th scope="col">가능 여부</th><th scope="col">근거와 조건</th></tr></thead>
+    <tbody>
+      <tr><td>회사 지급 노트북·휴대폰</td><td>가능</td><td>회사 자산. 취업규칙·서약에 사용 기록 확인 조항이 있어야 하며, 반납 후에는 초기화·사본 확보가 가능합니다.</td></tr>
+      <tr><td>사내 메일·클라우드·협업툴·ERP 기록</td><td>조건부 가능</td><td>회사가 운영하는 설비이므로 업무 목적 범위에서 확인합니다. 사전 고지와 목적의 정당성, 확인 범위의 최소화가 전제입니다.</td></tr>
+      <tr><td>출입 기록·CCTV</td><td>조건부 가능</td><td>사업장 출입 기록은 회사가 관리합니다. CCTV는 개인정보 보호법 제25조에 따라 설치 목적·안내판 등 운영 기준을 지켜야 합니다.</td></tr>
+      <tr><td>직원의 개인 휴대폰·개인 노트북</td><td>원칙적으로 불가</td><td>소유자 동의가 필요합니다. 동의 없이 열람하거나 복제하면 형사·민사 책임이 생길 수 있습니다.</td></tr>
+      <tr><td>개인 메일·개인 클라우드·개인 메신저</td><td>불가</td><td>회사 업무 자료가 들어 있어도 계정의 소유자는 개인입니다. 수사기관의 압수수색 등 적법한 절차가 필요합니다.</td></tr>
+      <tr><td>타인 계정 로그인</td><td>불가</td><td>비밀번호를 알고 있어도 정보통신망법 제48조의 침입에 해당할 수 있습니다.</td></tr>
+      <tr><td>통화 녹음·도청</td><td>불가</td><td>통신비밀보호법 제3조가 통신과 대화의 비밀을 보호합니다. 상대방 동의 없는 녹음은 증거 능력도 문제가 됩니다.</td></tr>
+      <tr><td>미행·잠복·사생활 조사</td><td>위험</td><td>사생활의 비밀과 자유(헌법 제17조)를 침해합니다. 확인 필요성이 있어도 방법이 정당해야 합니다.</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>실무에서 자주 갈리는 사례가 “직원 화면을 몰래 보는 것”입니다. 회사가 지급한 PC라도 <strong>상시 모니터링은 사전 고지와 비례 원칙</strong>이 필요합니다. 반대로 외부로 나가는 파일을 막기 위한 <strong>반출 통제(승인 없는 USB·외부 전송 차단)</strong>는 규정으로 정해 두면 운영할 수 있습니다. 감시를 늘리는 것보다, 나갈 수 있는 경로를 정리하는 편이 효과적이고 분쟁도 적습니다.</p>
+
+<h2>점검은 어떤 순서로 진행되나?</h2>
+<ol>
+  <li><strong>목적과 범위 확정</strong> — 무엇을 확인해 어떤 결정을 내릴 것인지 먼저 정합니다. “분위기를 보자”는 범위가 아닙니다.</li>
+  <li><strong>규정·계약 확인</strong> — 정보보안서약서, 비밀유지약정, 취업규칙, 기존 계약의 정보 제공 조항을 확인합니다. 볼 수 있는 근거가 여기 있습니다.</li>
+  <li><strong>기록 확보</strong> — 로그, 문서 접근 이력, 반출 기록, 회계 자료를 원본 상태로 보존합니다. 사본을 만들 때는 생성 시점과 해시값을 남깁니다.</li>
+  <li><strong>사실 확인</strong> — 회계 대조, 관련자 면담, 필요하면 지급 기기의 디지털 포렌식과 회의실·임원실의 TSCM 점검을 병행합니다.</li>
+  <li><strong>법률 검토</strong> — 노무(징계·해고 절차), 형사(고소·고발), 민사(손해배상·가처분) 판단은 변호사 검토를 거칩니다. 조사 결과가 곧 법적 결론은 아닙니다.</li>
+  <li><strong>보고와 권고</strong> — 확인한 사실, 확인하지 못한 사실, 남은 위험, 개선 권고를 구분해 정리합니다.</li>
+</ol>
+<p>2단계를 건너뛰고 3단계로 가는 경우가 가장 위험합니다. 확인한 내용이 정당해도 <strong>근거 없이 확보했다면 분쟁에서 쓰기 어려워집니다.</strong></p>
+
+<h2>자체 점검과 외부 의뢰, 무엇이 다른가?</h2>
+<p>모든 사안을 외부에 맡길 필요는 없습니다. 규정 정비와 간단한 사실 확인은 내부에서 처리하는 편이 빠릅니다. 다만 <strong>조사 대상이 내부 의사결정선 안에 있거나, 결과를 외부에 제출해야 하는 경우</strong>에는 절차의 독립성이 문제가 됩니다.</p>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th scope="col">구분</th><th scope="col">자체 점검</th><th scope="col">외부 기관 의뢰</th></tr></thead>
+    <tbody>
+      <tr><td>적합한 상황</td><td>규정·권한 정비, 단순한 자료 대조, 반출 통제 운영</td><td>징후가 구체적일 때, 임원이 관련된 사안, 제출·소송이 예상될 때</td></tr>
+      <tr><td>강점</td><td>비용이 적고 내부 사정을 잘 압니다</td><td>이해관계에서 떨어진 절차, 장비와 분석 역량, 기록의 형식</td></tr>
+      <tr><td>약점</td><td>조사 대상과 조사자가 겹칠 수 있고, 증거 보전 절차가 미숙하기 쉽습니다</td><td>비용과 기간이 들고, 사전에 범위를 확정해야 합니다</td></tr>
+      <tr><td>결과물</td><td>내부 메모 수준에 그치기 쉽습니다</td><td>확인 항목·방법·판정을 담은 보고서</td></tr>
+      <tr><td>연계</td><td>노무·법률 검토가 빠지기 쉽습니다</td><td>법률·회계 전문 파트너와 함께 판단</td></tr>
+    </tbody>
+  </table>
+</div>
+<p>탐정법인 홍익의 기업 리스크 예방관리는 <strong>횡령·배임 내부 조사, 주주 갈등·경영권 분쟁 자료 정리, 산업기밀·영업비밀 유출 대응</strong>을 범위로 하고, 법률·회계 판단이 필요한 부분은 제휴 전문 파트너와 함께 진행합니다. 지급 기기의 데이터 분석이 필요하면 <a href="../deleted-data-recovery/">디지털 포렌식</a>, 회의실·임원실의 물리적 유출 확인이 필요하면 <a href="../wiretap-detection/">TSCM 점검</a>을 같은 창구에서 조합합니다. 반대로 <strong>상대방의 개인 계정 열람이나 미행 같은 방법은 쓰지 않습니다.</strong> 그런 방식은 결과와 무관하게 의뢰인에게 위험이 됩니다.</p>
+
+<h2>비용과 기간은 무엇으로 정해지나</h2>
+<p>기업 리스크 점검은 정찰제가 아닙니다. 같은 “내부 조사”라도 확인 범위가 다르면 작업량이 몇 배로 갈립니다. 견적을 요청할 때 다음 항목을 정리해 주시면 범위가 빨리 좁혀집니다.</p>
+<ul>
+  <li><strong>대상과 인원</strong> — 확인할 부서·인원, 관련 기기 수</li>
+  <li><strong>기간</strong> — 사안이 진행 중인지, 이미 종료된 과거 자료인지</li>
+  <li><strong>자료의 양과 형태</strong> — 종이 자료인지, 시스템 로그인지, 암호화된 저장매체가 있는지</li>
+  <li><strong>필요한 결과물</strong> — 내부 참고용인지, 이사회·수사기관·법원 제출용인지</li>
+  <li><strong>연계 필요성</strong> — 노무·형사·민사 검토, 회계 감정이 함께 필요한지</li>
+</ul>
+<p>범위를 확인한 뒤 서면 견적으로 조건을 확정하고 진행하는 순서가 일반적입니다. “며칠이면 끝난다”는 말만으로 시작하면, 중간에 범위가 늘어나면서 비용과 일정이 어긋나기 쉽습니다.</p>
+
+<h2>정리</h2>
+<p>내부 리스크를 줄이는 순서는 기술보다 문서가 먼저입니다. <strong>볼 수 있는 대상을 규정으로 정하고, 볼 수 있는 기록을 남기고, 나가는 경로를 줄이는 것.</strong> 이 세 가지가 갖춰져 있으면 사고가 나도 사실관계를 정리할 수 있고, 사고를 막을 확률도 올라갑니다. 반대로 규정 없이 확인부터 시작하면, 확인한 내용보다 확인한 방법이 문제가 됩니다.</p>
+
+    </article>
+
+    <div class="author-box">
+      <div class="av">홍</div>
+      <div>
+        <b>탐정법인 홍익</b>
+        <p>TSCM(도청·감청·몰래카메라 탐지), 디지털 포렌식·복구, 가상자산 추적·회수, 기업 리스크 예방관리를 수행합니다. 점검 결과는 사용 장비와 측정 시간, 점검 항목을 담은 보고서로 제출합니다.</p>
+      </div>
+    </div>
+
+    <div class="author-box" style="display:block;max-width:760px">
+      <h3 style="font-size:17px;margin-bottom:14px">자주 묻는 질문</h3>
+      <div class="faq" style="border-top:0">
+      <details>
+        <summary><span class="q">Q.</span><span>퇴사한 직원의 회사 지급 노트북을 열어 봐도 되나요?</span><span class="ind">+</span></summary>
+        <div class="a"><p>회사 자산이므로 반납 후 확인할 수 있습니다. 다만 취업규칙이나 정보보안서약서에 사용 기록 확인에 관한 조항이 있고, 입사 시 그 내용을 안내했다는 기록이 있어야 합니다. 개인이 구입한 기기는 소유자 동의가 필요합니다.</p></div>
+      </details>
+      <details>
+        <summary><span class="q">Q.</span><span>직원의 개인 메신저나 개인 메일을 확인할 수 있나요?</span><span class="ind">+</span></summary>
+        <div class="a"><p>원칙적으로 불가능합니다. 업무 자료가 오갔다는 의심이 있어도 계정의 소유자는 개인이며, 동의 없는 열람은 형사·민사 책임으로 이어질 수 있습니다. 수사가 필요하면 수사기관의 적법한 절차를 통해야 합니다.</p></div>
+      </details>
+      <details>
+        <summary><span class="q">Q.</span><span>사내 메신저 기록은 회사가 열람할 수 있나요?</span><span class="ind">+</span></summary>
+        <div class="a"><p>회사가 운영하는 시스템이라면 업무 목적 범위에서 확인할 수 있지만, 사전 고지와 목적의 정당성, 확인 범위 최소화가 전제입니다. 사적 대화까지 무제한으로 들여다보는 방식은 분쟁에서 불리해집니다.</p></div>
+      </details>
+      <details>
+        <summary><span class="q">Q.</span><span>횡령 정황을 확인하면 바로 고소해야 하나요?</span><span class="ind">+</span></summary>
+        <div class="a"><p>먼저 원본 보존과 사실관계 정리가 필요합니다. 자료를 정리하다 증거가 흐려지면 이후 절차가 어려워집니다. 고소·고발은 별개의 판단이므로, 노무·형사 쟁점을 함께 검토한 뒤 결정하는 편이 안전합니다.</p></div>
+      </details>
+      <details>
+        <summary><span class="q">Q.</span><span>퇴사자에게 경업금지 약정을 받으면 유효한가요?</span><span class="ind">+</span></summary>
+        <div class="a"><p>직업 선택의 자유와 충돌하므로 기간·지역·업종이 합리적 범위 안에 있어야 하고, 대가를 정한 경우가 많습니다. 유효성은 개별 사안의 내용에 따라 법원이 판단하므로, 체결 전에 조항을 검토하는 것이 좋습니다.</p></div>
+      </details>
+      </div>
+    </div>
+
+    <div class="related">
+      <h3>이어서 읽을 글</h3>
+      <ul>
+      <li><a href="../../blog/deleted-data-recovery/">지운 사진·카톡, 정말 사라졌을까 — 복구 성공을 가르는 세 가지 조건 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></li>
+      <li><a href="../../blog/crypto-asset-tracing/">가상자산 추적, 이혼 소송에서 거래내역이 증거가 되려면 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></li>
+      <li><a href="../../blog/wiretap-detection/">도청탐지, 언제 필요하고 비용은 얼마일까 — 회의실·회장실 점검의 실제 기준 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></li>
+      </ul>
+    </div>
+
+    <div class="center mt-32">
+      <a class="btn btn-primary btn-lg" href="../../#consult">상담 신청하기 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+      <p style="font-size:13.5px;color:var(--muted);margin-top:12px">이름·전화번호·이메일 세 가지만 남겨 주시면 담당자가 연락드립니다.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <img src="../../assets/img/logo-navy-2x.png" alt="탐정법인 홍익" width="68" height="40">
+        <p>도청·감청·몰래카메라 탐지(TSCM), 디지털 포렌식·복구, 가상자산 추적·회수, 기업 리스크 예방관리. 확인한 사실을 사용 장비와 측정 시간까지 담은 보고서로 정리합니다.</p>
+      </div>
+      <div class="footer-col">
+        <h4>서비스</h4>
+        <ul>
+          <li><a href="../../#service-forensic">디지털 포렌식·복구</a></li>
+          <li><a href="../../#service-tscm">TSCM 도청·몰카 탐지</a></li>
+          <li><a href="../../#service-crypto">가상자산 추적·회수</a></li>
+          <li><a href="../../#service-corporate">기업 리스크 예방관리</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>안내</h4>
+        <ul>
+          <li><a href="../../#tscm">TSCM 비용·보고서</a></li>
+          <li><a href="../../blog/">블로그</a></li>
+          <li><a href="../../#consult">상담신청</a></li>
+          <li><a href="../../privacy/">개인정보처리방침</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-legal">
+      <span><b>상호</b> 주식회사 탐정법인홍익</span>
+      <span><b>대표자</b> 최재경</span>
+      <span><b>사업자번호</b> 561-86-02701</span>
+      <span><b>주소</b> 서울특별시 서초구 강남대로 359 대우도씨에빛2, 519호</span>
+      <span><b>정보책임자</b> 김민호</span>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 주식회사 탐정법인홍익. All rights reserved.</span>
+      <span>본 사이트의 상담은 홈페이지 상담신청 폼으로만 접수됩니다.</span>
+    </div>
+  </div>
+</footer>
+<a class="sticky-cta" href="../../#consult"><span class="btn btn-primary">상담신청 — 이름·전화번호·이메일</span></a>
+<script src="../../assets/js/intake.js?v=20261214a" defer></script>
+<script src="../../assets/js/main.js?v=20261214a" defer></script>
+</body>
+</html>

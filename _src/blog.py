@@ -45,6 +45,14 @@ POSTS = [
         "date": "2026-12-14",
         "read": "약 8분",
     },
+    {
+        "slug": "corporate-risk-prevention",
+        "tag": "기업 리스크",
+        "title": "퇴사 통보 다음 날, 파일은 이미 나갔다 — 내부 유출을 막는 합법 점검 5단계",
+        "desc": "퇴사자 반출, 내부 횡령, 산업기밀 유출은 사고 뒤 대응보다 사전 정비가 적게 듭니다. 회사가 볼 수 있는 범위(지급 기기·업무 시스템 기록)와 볼 수 없는 범위(개인 기기·개인 계정·통화), 퇴사 체크리스트와 점검 순서를 정리했습니다.",
+        "date": "2026-12-17",
+        "read": "약 10분",
+    },
 ]
 
 
@@ -74,8 +82,8 @@ def blog_index_body(p):
   <div class="wrap">
     <div class="crumb"><a href="{p}">홈</a><span>›</span><span>블로그</span></div>
     <h1>홍익탐정 블로그</h1>
-    <p class="lead">도청·감청·몰래카메라 탐지와 디지털 포렌식, 가상자산 추적을 의뢰하기 전에 확인해야 할 기준을 정리합니다. 현장에서 실제로 확인하는 항목과 비용 산정 방식, 보고서에 담기는 내용을 그대로 적었습니다.</p>
-    <div class="meta"><span class="tag">도청탐지</span><span class="tag">감청탐지</span><span class="tag">몰카탐지</span><span class="tag">가상자산 추적</span><span class="tag">디지털 포렌식</span></div>
+    <p class="lead">도청·감청·몰래카메라 탐지와 디지털 포렌식, 가상자산 추적, 기업 리스크 예방 점검을 의뢰하기 전에 확인해야 할 기준을 정리합니다. 현장에서 실제로 확인하는 항목과 비용 산정 방식, 보고서에 담기는 내용을 그대로 적었습니다.</p>
+    <div class="meta"><span class="tag">도청탐지</span><span class="tag">감청탐지</span><span class="tag">몰카탐지</span><span class="tag">가상자산 추적</span><span class="tag">디지털 포렌식</span><span class="tag">기업 리스크</span></div>
   </div>
 </section>
 
