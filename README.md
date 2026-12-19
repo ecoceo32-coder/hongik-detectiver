@@ -7,7 +7,7 @@
 
 | 경로 | 내용 |
 | --- | --- |
-| `/` | 홈 — 인력·고객층·비전, 4대 서비스, TSCM 비용·보고서, 현장 기록 사진, 법적 근거, FAQ, 상담신청 폼 |
+| `/` | 홈 — 인력·고객층·비전, 5대 서비스, TSCM 비용·보고서, 현장 기록 사진, 배우자 부정행위 사실조사, 법적 근거, FAQ, 상담신청 폼 |
 | `/blog/` | 블로그 목록 |
 | `/blog/wiretap-detection/` | 도청탐지 기준·비용 |
 | `/blog/eavesdropping-detection/` | 감청탐지 업체 등록 기준(통신비밀보호법 제10조의3) |
@@ -16,7 +16,7 @@
 | `/privacy/` | 개인정보처리방침 |
 | `/thanks/` | 상담 접수 완료 |
 | `/sitemap.xml`, `/robots.txt` | 검색엔진 등록용 |
-| `/llms.txt` | AI 검색(ChatGPT·퍼플렉시티 등)용 서비스 요약 — 정의, 4대 서비스, 기준 단가, 법적 근거, 주요 URL |
+| `/llms.txt` | AI 검색(ChatGPT·퍼플렉시티 등)용 서비스 요약 — 정의, 5대 서비스, 기준 단가, 법적 근거, 주요 URL |
 | `/feed.xml` | 블로그 RSS 2.0 피드(글 4편) |
 
 ## 수정 방법
@@ -54,4 +54,4 @@ git add -A && git commit -m "문구 수정" && git push
 
 ## 홈 섹션 순서 (2026-12-04 기준)
 
-hero → 지표(600명·100여 명) → 인력·고객(`#team`) → 4대 서비스(`#services`) → TSCM(`#tscm`) → 현장 기록(`#field`, 사진 4장) → 비용 → 포렌식(`#forensic`) → 가상자산(`#crypto`) → 기업 리스크(`#corporate`) → 진행 순서 → 비전(`#vision`) → 법적 근거(`#legal`) → 보고서(`#report-spec`) → FAQ(`#faq`) → 상담(`#consult`)
+hero → 지표(600명·100여 명) → 인력·고객(`#team`) → 5대 서비스(`#services`, 05 FACT-FINDING은 가로 카드) → TSCM(`#tscm`) → 현장 기록(`#field`, 사진 4장) → 비용 → 포렌식(`#forensic`) → 가상자산(`#crypto`) → 기업 리스크(`#corporate`) → 사실조사(`#factfinding`) → 진행 순서 → 비전(`#vision`) → 법적 근거(`#legal`) → 보고서(`#report-spec`) → FAQ(`#faq`) → 상담(`#consult`)

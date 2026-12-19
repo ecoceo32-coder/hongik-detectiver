@@ -49,6 +49,7 @@
         if (el.type === "checkbox" || el.type === "password" || el.type === "file" || el.type === "submit" || el.type === "button") return;
         var val;
         if (el.tagName === "SELECT" && el.selectedIndex > -1 && el.options[el.selectedIndex]) {
+          if (!el.value) return; // 안내용 첫 항목(값 없음)은 선택하지 않은 것으로 본다
           val = clean(el.options[el.selectedIndex].text);
         } else {
           val = clean(el.value);

@@ -36,13 +36,13 @@ def head(p, title, desc, canonical, keywords, jsonld, og_type="website", extra_h
 <link rel="apple-touch-icon" href="{p}assets/img/apple-touch-icon.png">
 <link rel="alternate" type="application/rss+xml" title="홍익탐정 블로그" href="{SITE}/feed.xml">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
-<link rel="stylesheet" href="{p}assets/css/style.css?v=20261207g">
+<link rel="stylesheet" href="{p}assets/css/style.css?v=20261219a">
 {extra_head}{jsonld}
 </head>"""
 
 
 NAVS = [
-    ("services", "4대 서비스", "/#services"),
+    ("services", "5대 서비스", "/#services"),
     ("team", "인력·고객", "/#team"),
     ("tscm", "TSCM 기준·FAQ", "/#tscm"),
     ("blog", "블로그", "/blog/"),
@@ -93,7 +93,7 @@ def footer(p):
     <div class="footer-top">
       <div class="footer-brand">
         <img src="{p}assets/img/logo-navy-2x.png" alt="탐정법인 홍익" width="68" height="40">
-        <p>도청·감청·몰래카메라 탐지(TSCM), 디지털 포렌식·복구, 가상자산 추적·회수, 기업 리스크 예방관리. 확인한 사실을 사용 장비와 측정 시간까지 담은 보고서로 정리합니다.</p>
+        <p>도청·감청·몰래카메라 탐지(TSCM), 디지털 포렌식·복구, 가상자산 추적·회수, 기업 리스크 예방관리, 배우자 부정행위 사실조사·증거수집. 확인한 사실을 사용 장비와 측정 시간까지 담은 보고서로 정리합니다.</p>
       </div>
       <div class="footer-col">
         <h4>서비스</h4>
@@ -102,6 +102,7 @@ def footer(p):
           <li><a href="{p}#service-tscm">TSCM 도청·몰카 탐지</a></li>
           <li><a href="{p}#service-crypto">가상자산 추적·회수</a></li>
           <li><a href="{p}#service-corporate">기업 리스크 예방관리</a></li>
+          <li><a href="{p}#service-factfinding">배우자 부정행위 사실조사·증거수집</a></li>
         </ul>
       </div>
       <div class="footer-col">
@@ -128,7 +129,7 @@ def footer(p):
   </div>
 </footer>
 <a class="sticky-cta" href="{p}#consult"><span class="btn btn-primary">상담신청 — 이름·전화번호·이메일</span></a>
-<script src="{p}assets/js/intake.js?v=20261214a" defer></script>
+<script src="{p}assets/js/intake.js?v=20261219a" defer></script>
 <script src="{p}assets/js/main.js?v=20261214a" defer></script>"""
 
 
@@ -141,7 +142,7 @@ def organization_jsonld():
   "alternateName": "홍익탐정",
   "url": "{SITE}/",
   "logo": "{SITE}/assets/img/logo-navy-2x.png",
-  "description": "도청·감청·몰래카메라 탐지(TSCM), 디지털 포렌식·복구, 가상자산 추적·회수, 기업 리스크 예방관리를 수행하는 탐정법인.",
+  "description": "도청·감청·몰래카메라 탐지(TSCM), 디지털 포렌식·복구, 가상자산 추적·회수, 기업 리스크 예방관리, 배우자 부정행위 사실조사·증거수집을 수행하는 탐정법인.",
   "taxID": "{LEGAL['bizno']}",
   "address": {{
     "@type": "PostalAddress",

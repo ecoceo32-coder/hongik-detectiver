@@ -571,3 +571,50 @@ h1.hero-title em::after{display:none}
   .field-card figcaption{padding:14px 16px 16px}
 }
 .tscm-band .doc{background:rgba(9,18,34,.38);backdrop-filter:blur(8px);border-color:rgba(255,255,255,.16)}
+
+/* ---------- 05 FACT-FINDING · 히어로 비밀 보장 배지 ---------- */
+.hero-trust{display:inline-flex;align-items:center;flex-wrap:wrap;gap:8px;margin:20px 0 0;padding:10px 18px;border-radius:999px;border:1px solid rgba(201,164,92,.45);background:rgba(201,164,92,.12);font-size:15px;line-height:1.5;font-weight:600;color:#e9eef6;letter-spacing:-0.01em}
+.hero-trust::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--gold-2);flex:none}
+.hero-trust b{color:var(--gold-2);font-weight:800}
+.cards-5 .card-wide{grid-column:1/-1;display:grid;grid-template-columns:1.08fr .92fr;gap:14px 48px;align-items:center;background:linear-gradient(135deg,#0d1a30 0%,#152744 60%,#1b3054 100%);border-color:transparent;color:#c6d2e2}
+.cards-5 .card-wide:hover{border-color:rgba(201,164,92,.5);box-shadow:var(--shadow-md)}
+.cards-5 .card-lead{display:flex;flex-direction:column;align-items:flex-start;min-width:0}
+.cards-5 .card-wide .card-num{color:var(--gold-2)}
+.cards-5 .card-wide h3{color:#fff;margin:14px 0 12px;font-size:24px}
+.cards-5 .card-wide p{color:#a9b8cc;margin-bottom:20px;max-width:34em}
+.cards-5 .card-wide ul{margin-bottom:0;gap:9px}
+.cards-5 .card-wide li{color:#d6dfec;font-size:15px}
+.cards-5 .card-wide .more{color:#fff;margin-top:0;display:inline-flex}
+.fact-grid{grid-template-columns:repeat(2,1fr);gap:22px}
+.fact-grid .feature{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px 26px 24px;box-shadow:var(--shadow-sm)}
+.compare-table{min-width:720px}
+@media (max-width:960px){
+  .cards-5 .card-wide{grid-template-columns:1fr;gap:20px}
+  .fact-grid{grid-template-columns:1fr}
+}
+@media (max-width:720px){
+  .compare-wrap{border:0;background:transparent;border-radius:0;overflow:visible}
+  .compare-table{min-width:0;font-size:14.5px}
+  .compare-table thead{display:none}
+  .compare-table,.compare-table tbody,.compare-table tr,.compare-table td{display:block;width:100%}
+  .compare-table tr{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px 12px;margin-bottom:12px}
+  .compare-table tr:last-child{margin-bottom:0}
+  .compare-table td{border:0;padding:9px 0 0}
+  .compare-table td:first-child{padding:0 0 10px;border-bottom:1px solid var(--line);font-size:16px;color:var(--ink)}
+  .compare-table td[data-label]::before{content:attr(data-label);display:block;font-size:12px;font-weight:800;letter-spacing:.03em;color:var(--gold);margin-bottom:2px}
+}
+/* ---------- 상담 폼: 상담 분야 선택 · 비밀 보장 안내 ---------- */
+.field select{
+  width:100%;height:54px;padding:0 44px 0 16px;border:1px solid var(--line-2);border-radius:11px;
+  font-size:16px;font-family:inherit;color:var(--ink);cursor:pointer;
+  background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' viewBox='0 0 14 9' fill='none'%3E%3Cpath d='M1 1l6 6 6-6' stroke='%235c6a7f' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right 16px center/14px 9px;
+  appearance:none;-webkit-appearance:none;transition:border-color .15s ease,box-shadow .15s ease;
+}
+.field select:focus{outline:none;border-color:var(--ink);box-shadow:0 0 0 4px rgba(13,26,48,.07)}
+.form-assure{
+  display:flex;align-items:center;gap:10px;margin:0 0 20px;padding:14px 18px;border-radius:12px;
+  background:var(--gold-soft);border:1px solid rgba(169,130,59,.32);color:var(--ink);
+  font-size:16px;font-weight:600;line-height:1.5;letter-spacing:-0.01em;
+}
+.form-assure svg{flex:none;color:var(--gold)}
+.form-assure b{color:var(--gold);font-weight:800}
