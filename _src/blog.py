@@ -53,6 +53,14 @@ POSTS = [
         "date": "2026-12-17",
         "read": "약 10분",
     },
+    {
+        "slug": "apartment-tscm-inspection",
+        "tag": "아파트 TSCM",
+        "title": "아파트 회의실에 도청장치가? — 입주자대표회의 TSCM 점검, 의결부터 보고서 공개까지",
+        "desc": "아파트 단지 공용 공간(회의실·관리사무소·경비실·커뮤니티 시설·지하주차장)의 도청·몰래카메라 점검을 입주자대표회의가 의뢰하는 절차를 정리했습니다. 공용부와 세대 내부의 경계, 의결과 예산 집행, 점검 순서와 비용 기준, 보고서 공개 범위, 발견 시 대응까지.",
+        "date": "2026-12-21",
+        "read": "약 9분",
+    },
 ]
 
 
@@ -83,7 +91,7 @@ def blog_index_body(p):
     <div class="crumb"><a href="{p}">홈</a><span>›</span><span>블로그</span></div>
     <h1>홍익탐정 블로그</h1>
     <p class="lead">도청·감청·몰래카메라 탐지와 디지털 포렌식, 가상자산 추적, 기업 리스크 예방 점검을 의뢰하기 전에 확인해야 할 기준을 정리합니다. 현장에서 실제로 확인하는 항목과 비용 산정 방식, 보고서에 담기는 내용을 그대로 적었습니다.</p>
-    <div class="meta"><span class="tag">도청탐지</span><span class="tag">감청탐지</span><span class="tag">몰카탐지</span><span class="tag">가상자산 추적</span><span class="tag">디지털 포렌식</span><span class="tag">기업 리스크</span></div>
+    <div class="meta"><span class="tag">도청탐지</span><span class="tag">감청탐지</span><span class="tag">몰카탐지</span><span class="tag">가상자산 추적</span><span class="tag">디지털 포렌식</span><span class="tag">기업 리스크</span><span class="tag">아파트 TSCM</span></div>
   </div>
 </section>
 

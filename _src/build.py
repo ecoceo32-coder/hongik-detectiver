@@ -11,12 +11,13 @@ from pathlib import Path
 import blog
 import blog2
 import blog3
+import blog4
 import framework
 import home
 from framework import LEGAL, SITE, page
 
 OUT = Path(__file__).resolve().parent.parent
-TODAY = "2026-12-19"
+TODAY = "2026-12-21"
 PAGES = []
 
 
@@ -161,6 +162,8 @@ ARTICLES = [
      "디지털 포렌식, 데이터 복구, 삭제 파일 복구, 휴대폰 복구, 침수 데이터 복구, 디지털 증거"),
     (blog.POSTS[5], blog3.A6, blog3.A6_FAQ, ["deleted-data-recovery", "crypto-asset-tracing", "wiretap-detection"],
      "기업 리스크 예방관리, 내부 유출, 퇴사자 반출, 횡령·배임 내부 조사, 산업기밀 유출, 영업비밀 보호, 내부감사, 디지털 포렌식"),
+    (blog.POSTS[6], blog4.A7, blog4.A7_FAQ, ["wiretap-detection", "hidden-camera-detection", "eavesdropping-detection"],
+     "아파트 TSCM, 입주자대표회의 도청 점검, 공동주택 도청탐지, 관리사무소 몰래카메라, 아파트 공용부 점검, TSCM 점검 비용, 정밀 보고서"),
 ]
 BY_SLUG = {p["slug"]: p for p in blog.POSTS}
 
@@ -469,6 +472,7 @@ LLMS = f"""# 홍익탐정 (탐정법인 홍익)
 - [가상자산 추적, 이혼 소송에서 거래내역이 증거가 되려면]({u("/blog/crypto-asset-tracing/")})
 - [지운 사진·카톡, 정말 사라졌을까 — 복구 성공을 가르는 세 가지 조건]({u("/blog/deleted-data-recovery/")})
 - [퇴사 통보 다음 날, 파일은 이미 나갔다 — 내부 유출을 막는 합법 점검 5단계]({u("/blog/corporate-risk-prevention/")})
+- [아파트 회의실에 도청장치가? — 입주자대표회의 TSCM 점검, 의결부터 보고서 공개까지]({u("/blog/apartment-tscm-inspection/")})
 - [개인정보처리방침]({u("/privacy/")})
 
 ## 상담 접수
