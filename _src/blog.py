@@ -61,6 +61,14 @@ POSTS = [
         "date": "2026-12-21",
         "read": "약 9분",
     },
+    {
+        "slug": "public-school-tscm-report",
+        "tag": "공공기관 TSCM",
+        "title": "도청 점검, 기록이 없으면 없었던 일이 된다 — 공공기관·학교 TSCM 제출용 보고서 기준",
+        "desc": "공공기관·학교가 TSCM(도청·감청·몰래카메라) 점검을 의뢰할 때 평가·감사·내부 보고용으로 쓰는 제출용 보고서 기준을 정리했습니다. 대상 공간과 법적 근거, 보고서 필수 항목(장비·측정 시간·체크리스트·판정), 판정 3단계와 한계 표기, 증빙 서류와 비용, 점검 주기·재점검까지.",
+        "date": "2026-12-24",
+        "read": "약 9분",
+    },
 ]
 
 
@@ -91,7 +99,7 @@ def blog_index_body(p):
     <div class="crumb"><a href="{p}">홈</a><span>›</span><span>블로그</span></div>
     <h1>홍익탐정 블로그</h1>
     <p class="lead">도청·감청·몰래카메라 탐지와 디지털 포렌식, 가상자산 추적, 기업 리스크 예방 점검을 의뢰하기 전에 확인해야 할 기준을 정리합니다. 현장에서 실제로 확인하는 항목과 비용 산정 방식, 보고서에 담기는 내용을 그대로 적었습니다.</p>
-    <div class="meta"><span class="tag">도청탐지</span><span class="tag">감청탐지</span><span class="tag">몰카탐지</span><span class="tag">가상자산 추적</span><span class="tag">디지털 포렌식</span><span class="tag">기업 리스크</span><span class="tag">아파트 TSCM</span></div>
+    <div class="meta"><span class="tag">도청탐지</span><span class="tag">감청탐지</span><span class="tag">몰카탐지</span><span class="tag">가상자산 추적</span><span class="tag">디지털 포렌식</span><span class="tag">기업 리스크</span><span class="tag">아파트 TSCM</span><span class="tag">공공기관 TSCM</span></div>
   </div>
 </section>
 

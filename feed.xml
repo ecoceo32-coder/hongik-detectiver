@@ -6,7 +6,7 @@
     <atom:link href="https://detec24.kr/feed.xml" rel="self" type="application/rss+xml" />
     <description>도청탐지·감청탐지·몰카탐지와 가상자산 추적을 의뢰하기 전에 확인해야 할 기준. 점검 절차, 사용 장비, 비용 산정 방식, 보고서 구성, 법적 근거를 정리한 홍익탐정 블로그입니다.</description>
     <language>ko</language>
-    <lastBuildDate>Mon, 21 Dec 2026 10:38:04 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 10:40:39 +0900</lastBuildDate>
     <generator>Hongik Detective static site</generator>
     <copyright>© 2026 주식회사 탐정법인홍익. All rights reserved.</copyright>
     <item>
@@ -64,6 +64,14 @@
       <pubDate>Mon, 21 Dec 2026 09:00:00 +0900</pubDate>
       <category>아파트 TSCM</category>
       <description>아파트 단지 공용 공간(회의실·관리사무소·경비실·커뮤니티 시설·지하주차장)의 도청·몰래카메라 점검을 입주자대표회의가 의뢰하는 절차를 정리했습니다. 공용부와 세대 내부의 경계, 의결과 예산 집행, 점검 순서와 비용 기준, 보고서 공개 범위, 발견 시 대응까지.</description>
+    </item>
+    <item>
+      <title>도청 점검, 기록이 없으면 없었던 일이 된다 — 공공기관·학교 TSCM 제출용 보고서 기준</title>
+      <link>https://detec24.kr/blog/public-school-tscm-report/</link>
+      <guid isPermaLink="true">https://detec24.kr/blog/public-school-tscm-report/</guid>
+      <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
+      <category>공공기관 TSCM</category>
+      <description>공공기관·학교가 TSCM(도청·감청·몰래카메라) 점검을 의뢰할 때 평가·감사·내부 보고용으로 쓰는 제출용 보고서 기준을 정리했습니다. 대상 공간과 법적 근거, 보고서 필수 항목(장비·측정 시간·체크리스트·판정), 판정 3단계와 한계 표기, 증빙 서류와 비용, 점검 주기·재점검까지.</description>
     </item>
   </channel>
 </rss>
