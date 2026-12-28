@@ -69,6 +69,14 @@ POSTS = [
         "date": "2026-12-24",
         "read": "약 9분",
     },
+    {
+        "slug": "pre-employment-background-check",
+        "tag": "채용 검증",
+        "title": "면접은 통과했는데 경력증명서가 안 나왔다 — 채용 전 신원·이력 확인, 합법적으로 어디까지 보나",
+        "desc": "채용 전 신원·이력 확인이 어디까지 합법인지 정리했습니다. 채용절차법 제4조의3이 금지하는 항목, 주민등록번호·민감정보 수집 제한, 범죄경력 조회 요건, 학력·경력·자격 검증 방법, 평판조회 절차, 거짓 이력 발견 시 대응까지 실무 기준으로 담았습니다.",
+        "date": "2026-12-28",
+        "read": "약 10분",
+    },
 ]
 
 
@@ -99,7 +107,7 @@ def blog_index_body(p):
     <div class="crumb"><a href="{p}">홈</a><span>›</span><span>블로그</span></div>
     <h1>홍익탐정 블로그</h1>
     <p class="lead">도청·감청·몰래카메라 탐지와 디지털 포렌식, 가상자산 추적, 기업 리스크 예방 점검을 의뢰하기 전에 확인해야 할 기준을 정리합니다. 현장에서 실제로 확인하는 항목과 비용 산정 방식, 보고서에 담기는 내용을 그대로 적었습니다.</p>
-    <div class="meta"><span class="tag">도청탐지</span><span class="tag">감청탐지</span><span class="tag">몰카탐지</span><span class="tag">가상자산 추적</span><span class="tag">디지털 포렌식</span><span class="tag">기업 리스크</span><span class="tag">아파트 TSCM</span><span class="tag">공공기관 TSCM</span></div>
+    <div class="meta"><span class="tag">도청탐지</span><span class="tag">감청탐지</span><span class="tag">몰카탐지</span><span class="tag">가상자산 추적</span><span class="tag">디지털 포렌식</span><span class="tag">기업 리스크</span><span class="tag">아파트 TSCM</span><span class="tag">공공기관 TSCM</span><span class="tag">채용 검증</span></div>
   </div>
 </section>
 

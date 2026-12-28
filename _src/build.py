@@ -13,12 +13,13 @@ import blog2
 import blog3
 import blog4
 import blog5
+import blog6
 import framework
 import home
 from framework import LEGAL, SITE, page
 
 OUT = Path(__file__).resolve().parent.parent
-TODAY = "2026-12-24"
+TODAY = "2026-12-28"
 PAGES = []
 
 
@@ -167,6 +168,8 @@ ARTICLES = [
      "아파트 TSCM, 입주자대표회의 도청 점검, 공동주택 도청탐지, 관리사무소 몰래카메라, 아파트 공용부 점검, TSCM 점검 비용, 정밀 보고서"),
     (blog.POSTS[7], blog5.A8, blog5.A8_FAQ, ["eavesdropping-detection", "apartment-tscm-inspection", "wiretap-detection"],
      "공공기관 TSCM, 학교 TSCM 점검, TSCM 제출용 보고서, 도청 점검 보고서, 교장실 도청탐지, 교무실 몰래카메라, 공공기관 보안 점검, TSCM 점검 비용, 정밀 보고서, 측정 시간"),
+    (blog.POSTS[8], blog6.A9, blog6.A9_FAQ, ["corporate-risk-prevention", "deleted-data-recovery", "eavesdropping-detection"],
+     "채용 전 신원 확인, 채용 전 이력 확인, 평판조회, 레퍼런스 체크, 경력증명서 진위, 학력 진위확인, 채용절차법 제4조의3, 개인정보 보호법 제23조, 주민등록번호 수집, 범죄경력 조회, 허위 이력 해고, 기업 리스크 예방관리, 합법 채용 검증, 채용 동의서"),
 ]
 BY_SLUG = {p["slug"]: p for p in blog.POSTS}
 
@@ -477,6 +480,7 @@ LLMS = f"""# 홍익탐정 (탐정법인 홍익)
 - [퇴사 통보 다음 날, 파일은 이미 나갔다 — 내부 유출을 막는 합법 점검 5단계]({u("/blog/corporate-risk-prevention/")})
 - [아파트 회의실에 도청장치가? — 입주자대표회의 TSCM 점검, 의결부터 보고서 공개까지]({u("/blog/apartment-tscm-inspection/")})
 - [도청 점검, 기록이 없으면 없었던 일이 된다 — 공공기관·학교 TSCM 제출용 보고서 기준]({u("/blog/public-school-tscm-report/")})
+- [면접은 통과했는데 경력증명서가 안 나왔다 — 채용 전 신원·이력 확인, 합법적으로 어디까지 보나]({u("/blog/pre-employment-background-check/")})
 - [개인정보처리방침]({u("/privacy/")})
 
 ## 상담 접수

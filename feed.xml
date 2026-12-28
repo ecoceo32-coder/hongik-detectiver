@@ -6,7 +6,7 @@
     <atom:link href="https://detec24.kr/feed.xml" rel="self" type="application/rss+xml" />
     <description>도청탐지·감청탐지·몰카탐지와 가상자산 추적을 의뢰하기 전에 확인해야 할 기준. 점검 절차, 사용 장비, 비용 산정 방식, 보고서 구성, 법적 근거를 정리한 홍익탐정 블로그입니다.</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 24 Dec 2026 10:40:39 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 10:43:26 +0900</lastBuildDate>
     <generator>Hongik Detective static site</generator>
     <copyright>© 2026 주식회사 탐정법인홍익. All rights reserved.</copyright>
     <item>
@@ -72,6 +72,14 @@
       <pubDate>Thu, 24 Dec 2026 09:00:00 +0900</pubDate>
       <category>공공기관 TSCM</category>
       <description>공공기관·학교가 TSCM(도청·감청·몰래카메라) 점검을 의뢰할 때 평가·감사·내부 보고용으로 쓰는 제출용 보고서 기준을 정리했습니다. 대상 공간과 법적 근거, 보고서 필수 항목(장비·측정 시간·체크리스트·판정), 판정 3단계와 한계 표기, 증빙 서류와 비용, 점검 주기·재점검까지.</description>
+    </item>
+    <item>
+      <title>면접은 통과했는데 경력증명서가 안 나왔다 — 채용 전 신원·이력 확인, 합법적으로 어디까지 보나</title>
+      <link>https://detec24.kr/blog/pre-employment-background-check/</link>
+      <guid isPermaLink="true">https://detec24.kr/blog/pre-employment-background-check/</guid>
+      <pubDate>Mon, 28 Dec 2026 09:00:00 +0900</pubDate>
+      <category>채용 검증</category>
+      <description>채용 전 신원·이력 확인이 어디까지 합법인지 정리했습니다. 채용절차법 제4조의3이 금지하는 항목, 주민등록번호·민감정보 수집 제한, 범죄경력 조회 요건, 학력·경력·자격 검증 방법, 평판조회 절차, 거짓 이력 발견 시 대응까지 실무 기준으로 담았습니다.</description>
     </item>
   </channel>
 </rss>
