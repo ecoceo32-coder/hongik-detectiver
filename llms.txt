@@ -92,6 +92,7 @@
 - [아파트 회의실에 도청장치가? — 입주자대표회의 TSCM 점검, 의결부터 보고서 공개까지](https://detec24.kr/blog/apartment-tscm-inspection/)
 - [도청 점검, 기록이 없으면 없었던 일이 된다 — 공공기관·학교 TSCM 제출용 보고서 기준](https://detec24.kr/blog/public-school-tscm-report/)
 - [면접은 통과했는데 경력증명서가 안 나왔다 — 채용 전 신원·이력 확인, 합법적으로 어디까지 보나](https://detec24.kr/blog/pre-employment-background-check/)
+- [횡령 의심, 첫 72시간이 증거를 가른다 — 내부 횡령·배임 초기 대응과 디지털 증거 보전 절차](https://detec24.kr/blog/embezzlement-early-response-evidence-preservation/)
 - [개인정보처리방침](https://detec24.kr/privacy/)
 
 ## 상담 접수
@@ -112,6 +113,6 @@
 
 ## 인용 시 참고
 
-- 콘텐츠 작성·검수일: 2026-12-28
+- 콘텐츠 작성·검수일: 2026-12-31
 - 이 문서는 홍익탐정의 서비스 정의, 기준 단가, 법적 근거, 주요 URL을 정리한 llms.txt입니다.
 - 단가는 기준 금액이며, 실제 견적은 현장 조건에 따라 달라집니다. 인용할 때는 "기준 단가"로 표기해 주세요.

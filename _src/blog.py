@@ -77,6 +77,14 @@ POSTS = [
         "date": "2026-12-28",
         "read": "약 10분",
     },
+    {
+        "slug": "embezzlement-early-response-evidence-preservation",
+        "tag": "횡령 초기 대응",
+        "title": "횡령 의심, 첫 72시간이 증거를 가른다 — 내부 횡령·배임 초기 대응과 디지털 증거 보전 절차",
+        "desc": "내부 횡령·배임 의심 정황을 포착한 직후, 법적 효력을 지키며 로그·회계자료·이메일·기기 원본을 보전하는 순서를 정리했습니다. 원본성·무결성·연속성 기준, 초기 72시간 대응표, 자체 조사와 수사 의뢰의 경계, 회사가 확인할 수 있는 범위, 수사 의뢰 전 점검 체크리스트까지.",
+        "date": "2026-12-31",
+        "read": "약 10분",
+    },
 ]
 
 
@@ -107,7 +115,7 @@ def blog_index_body(p):
     <div class="crumb"><a href="{p}">홈</a><span>›</span><span>블로그</span></div>
     <h1>홍익탐정 블로그</h1>
     <p class="lead">도청·감청·몰래카메라 탐지와 디지털 포렌식, 가상자산 추적, 기업 리스크 예방 점검을 의뢰하기 전에 확인해야 할 기준을 정리합니다. 현장에서 실제로 확인하는 항목과 비용 산정 방식, 보고서에 담기는 내용을 그대로 적었습니다.</p>
-    <div class="meta"><span class="tag">도청탐지</span><span class="tag">감청탐지</span><span class="tag">몰카탐지</span><span class="tag">가상자산 추적</span><span class="tag">디지털 포렌식</span><span class="tag">기업 리스크</span><span class="tag">아파트 TSCM</span><span class="tag">공공기관 TSCM</span><span class="tag">채용 검증</span></div>
+    <div class="meta"><span class="tag">도청탐지</span><span class="tag">감청탐지</span><span class="tag">몰카탐지</span><span class="tag">가상자산 추적</span><span class="tag">디지털 포렌식</span><span class="tag">기업 리스크</span><span class="tag">아파트 TSCM</span><span class="tag">공공기관 TSCM</span><span class="tag">채용 검증</span><span class="tag">횡령 초기 대응</span></div>
   </div>
 </section>
 
