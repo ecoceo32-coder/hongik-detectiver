@@ -151,7 +151,7 @@ def article_shell(p, post, body, faqs, related):
     <div class="article-head">
       <div class="article-tags"><a href="{p}blog/">{post['tag']}</a></div>
       <h1>{post['title']}</h1>
-      <p class="lead" style="margin-top:18px;font-size:17.5px;color:#4a5568">{post['desc']}</p>
+      <p class="lead" style="margin-top:18px;font-size:17.5px;color:var(--muted)">{post['desc']}</p>
       <div class="article-meta"><span>{_kr_date(post['date'])}</span><span>탐정법인 홍익</span><span>{post['read']}</span></div>
     </div>
   </div>

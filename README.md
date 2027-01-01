@@ -35,7 +35,16 @@ git add -A && git commit -m "문구 수정" && git push
 - `_src/blog.py`, `_src/blog2.py` — 블로그 목록과 글 4편
 - `_src/build.py` — 페이지 조립, sitemap·robots·llms.txt·feed.xml 생성
 - `assets/css/style.css`, `assets/js/main.js` — 디자인·동작 (직접 수정 가능)
-- `assets/img/field-*.webp` — 홈 현장 기록 사진(공식 블로그 원본을 크롭·보정), `tscm-band.webp` — TSCM 밴드 배경
+- `assets/img/field-*.webp` — 홈 현장 기록 사진(공식 블로그 원본을 크롭·보정), `hero-light-office-v2.webp` — 홈 히어로 사진(화이트 톤 상담실)
+
+### 디자인 테마 (2027-01-01 갱신)
+
+**초밝은 화이트·로열 블루 v2** — 순백 `#FFFFFF` · 아이스 그레이 `#F8FAFC` · 소프트 블루 틴트 `#EFF6FF` 바탕에 로열 블루 `#2563EB`/`#1D4ED8`, 스카이 `#0EA5E9`, 글자 차콜 `#1E293B`·슬레이트 `#475569`. 짙은 네이비·골드·베이지 면은 쓰지 않습니다.
+
+- 색 토큰은 `assets/css/style.css`의 `:root`에 있습니다(`--blue`, `--blue-deep`, `--sky`, `--ink`, `--muted`, `--soft`, `--tint`, `--blue-mid`, `--blue-line`).
+- 홈 섹션 배경은 `style.css`의 `#team`~`#consult` id별 톤 매핑으로 화이트↔아이스 그레이↔블루 틴트가 교차합니다. 새 섹션을 넣으면 같은 방식으로 배경을 지정하세요.
+- 히어로 마크업은 `_src/home.py`의 `HOME_BODY` 맨 앞 `<section class="hero">`이며, 하위 페이지(`blog/`·`privacy/`·`thanks/`·`404`)도 같은 `style.css`를 씁니다.
+- CSS를 크게 바꾸면 `_src/framework.py`의 `style.css?v=...` 버전 문자열도 함께 올립니다.
 
 ## 상담 폼
 

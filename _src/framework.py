@@ -31,12 +31,12 @@ def head(p, title, desc, canonical, keywords, jsonld, og_type="website", extra_h
 <meta property="og:image" content="{SITE}/assets/img/logo-navy-2x.png">
 <meta property="og:locale" content="ko_KR">
 <meta name="twitter:card" content="summary">
-<meta name="theme-color" content="#0d1a30">
+<meta name="theme-color" content="#ffffff">
 <link rel="icon" href="{p}assets/img/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="{p}assets/img/apple-touch-icon.png">
 <link rel="alternate" type="application/rss+xml" title="홍익탐정 블로그" href="{SITE}/feed.xml">
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
-<link rel="stylesheet" href="{p}assets/css/style.css?v=20261219b">
+<link rel="stylesheet" href="{p}assets/css/style.css?v=20270101a">
 {extra_head}{jsonld}
 </head>"""
 

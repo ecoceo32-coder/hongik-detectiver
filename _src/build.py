@@ -20,7 +20,7 @@ import home
 from framework import LEGAL, SITE, page
 
 OUT = Path(__file__).resolve().parent.parent
-TODAY = "2026-12-31"
+TODAY = "2027-01-01"
 PAGES = []
 
 
