@@ -36,6 +36,7 @@ git add -A && git commit -m "문구 수정" && git push
 - `_src/build.py` — 페이지 조립, sitemap·robots·llms.txt·feed.xml 생성
 - `assets/css/style.css`, `assets/js/main.js` — 디자인·동작 (직접 수정 가능)
 - `assets/img/field-*.webp` — 홈 현장 기록 사진(공식 블로그 원본을 크롭·보정), `hero-light-office-v2.webp` — 홈 히어로 사진(화이트 톤 상담실)
+- `assets/img/process-step-1~4.webp` — 홈 「의뢰 진행 4단계」(`#process`) 카드 일러스트(540×490, 비공개 상담·서면 계약·견적·합법 현장 조사·결과 보고서·파기). 카드·배지·화살표는 `_src/home.py`의 `.proc-*` 마크업과 `style.css`의 `process · 의뢰 진행 4단계` 블록에서 만듭니다.
 
 ### 디자인 테마 (2027-01-01 갱신)
 

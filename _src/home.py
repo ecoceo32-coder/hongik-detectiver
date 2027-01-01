@@ -8,6 +8,7 @@ IC_REPORT = '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke=
 IC_G_SHIELD = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 4 6v6c0 5 3.4 9.4 8 10 4.6-.6 8-5 8-10V6l-8-4Z"/><path d="m9 12 2 2 4-4"/></svg>'
 IC_G_LOCK = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>'
 IC_G_DOC = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6"/><path d="m9 15 2 2 4-4"/></svg>'
+PROC_ARROW = '<span class="proc-arrow" aria-hidden="true"><svg viewBox="0 0 32 24" fill="none" focusable="false"><path d="M2 12h25" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M20 5.5 27 12l-7 6.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>'
 
 
 def _row(n):
@@ -520,15 +521,63 @@ HOME_BODY = f"""
   <div class="wrap">
     <div class="sec-head">
       <span class="sec-kicker">Process</span>
-      <h2>진행 순서</h2>
-      <p>상담부터 보고서까지 네 단계입니다. 어느 단계에서 멈춰도 그때까지의 결과는 남습니다.</p>
+      <h2>의뢰 진행 4단계</h2>
+      <p>상담부터 보고서 납품·원본 파기까지 네 단계입니다. 어느 단계에서 멈춰도 그때까지의 결과는 남습니다.</p>
     </div>
-    <div class="steps">
-      <div class="step"><span class="n">STEP 01</span><h3>상담 접수</h3><p>이름·전화번호·이메일만 남겨 주시면 담당자가 전화로 상황을 듣습니다.</p></div>
-      <div class="step"><span class="n">STEP 02</span><h3>범위·견적 확정</h3><p>면적, 목적, 일정을 확인해 점검 범위와 비용을 서면으로 정리합니다.</p></div>
-      <div class="step"><span class="n">STEP 03</span><h3>현장 점검·분석</h3><p>주파수 측정과 물리 점검, 기기·거래내역 분석을 진행합니다.</p></div>
-      <div class="step"><span class="n">STEP 04</span><h3>보고서 제출</h3><p>사용 장비·측정 시간·점검 항목·판정을 담은 보고서를 전달합니다.</p></div>
-    </div>
+    <ol class="proc-steps" aria-label="홍익탐정 의뢰 진행 4단계">
+      <li class="proc-step">
+        <article class="proc-card">
+          <figure class="proc-figure">
+            <img src="assets/img/process-step-1.webp" alt="자물쇠가 채워진 봉투와 자물쇠가 달린 서류, 온라인 신청 폼 — 비공개 상담 접수 일러스트" width="540" height="490" loading="lazy" decoding="async">
+          </figure>
+          <div class="proc-body">
+            <span class="proc-badge">STEP 01</span>
+            <h3>비공개 상담</h3>
+            <p>이메일·온라인 폼으로 상황을 접수합니다. 상담 내용은 외부에 공개되지 않습니다.</p>
+          </div>
+        </article>
+        {PROC_ARROW}
+      </li>
+      <li class="proc-step">
+        <article class="proc-card">
+          <figure class="proc-figure">
+            <img src="assets/img/process-step-2.webp" alt="서명한 계약서와 만년필, 클립보드 계약서, 견적 체크리스트 — 서면 계약·견적 일러스트" width="540" height="490" loading="lazy" decoding="async">
+          </figure>
+          <div class="proc-body">
+            <span class="proc-badge">STEP 02</span>
+            <h3>서면 계약·견적</h3>
+            <p>범위·비용·일정을 확정하고, 비밀유지 서면 계약을 작성합니다.</p>
+          </div>
+        </article>
+        {PROC_ARROW}
+      </li>
+      <li class="proc-step">
+        <article class="proc-card">
+          <figure class="proc-figure">
+            <img src="assets/img/process-step-3.webp" alt="돋보기와 안테나가 달린 탐지 장비, 휴대용 탐지기 — 합법 현장 조사 일러스트" width="540" height="490" loading="lazy" decoding="async">
+          </figure>
+          <div class="proc-body">
+            <span class="proc-badge">STEP 03</span>
+            <h3>합법 현장 조사</h3>
+            <p>TSCM 도청·몰카 탐지, 디지털 포렌식, 디지털자산 추적, 사실조사를 진행합니다. 모든 과정은 법령 범위를 준수합니다.</p>
+          </div>
+        </article>
+        {PROC_ARROW}
+      </li>
+      <li class="proc-step">
+        <article class="proc-card">
+          <figure class="proc-figure">
+            <img src="assets/img/process-step-4.webp" alt="끈으로 묶은 공식 보고서와 파쇄기 — 결과 보고서·파기 일러스트" width="540" height="490" loading="lazy" decoding="async">
+          </figure>
+          <div class="proc-body">
+            <span class="proc-badge">STEP 04</span>
+            <h3>결과 보고서·파기</h3>
+            <p>장비·측정 시간·판정을 기록한 공식 보고서를 납품한 뒤, 원본 자료를 안전하게 파기합니다.</p>
+          </div>
+        </article>
+        {PROC_ARROW}
+      </li>
+    </ol>
   </div>
 </section>
 
