@@ -187,7 +187,7 @@ def article_shell(p, post, body, faqs, related):
 
     <div class="center mt-32">
       <a class="btn btn-primary btn-lg" href="{p}#consult">상담 신청하기 {ARROW}</a>
-      <p style="font-size:13.5px;color:var(--muted);margin-top:12px">이름·전화번호·이메일 세 가지만 남겨 주시면 담당자가 연락드립니다.</p>
+      <p style="font-size:13.5px;color:var(--muted);margin-top:12px">이메일 주소 하나만 남겨 주시면 담당자가 연락드립니다. 상담 내용은 비밀이 보장됩니다.</p>
     </div>
   </div>
 </section>

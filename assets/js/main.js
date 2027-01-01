@@ -36,7 +36,7 @@
   function initConsult(form) {
     var status = form.querySelector(".form-status");
     var btn = form.querySelector('button[type="submit"]');
-    var submitLabel = btn ? btn.textContent : "";
+    var submitHTML = btn ? btn.innerHTML : "";
     var sending = false;
 
     function setStatus(kind, text) {
@@ -49,7 +49,7 @@
       sending = !!on;
       if (!btn) return;
       btn.disabled = !!on;
-      btn.textContent = on ? "전송 중…" : submitLabel;
+      btn.innerHTML = on ? "전송 중…" : submitHTML;
     }
 
     // 폼에 실제로 담길 값을 그대로 모은다(체크 안 된 항목·제어용 필드 제외)
@@ -91,13 +91,9 @@
     form.addEventListener("submit", function (e) {
       if (sending) { e.preventDefault(); return; }
 
-      var nameEl = form.querySelector('[name="이름"]');
-      var phoneEl = form.querySelector('[name="전화번호"]');
       var emailEl = form.querySelector('[name="이메일"]');
       var honeyEl = form.querySelector('[name="_gotcha"]');
 
-      var name = (nameEl && nameEl.value || "").trim();
-      var phone = (phoneEl && phoneEl.value || "").trim();
       var email = (emailEl && emailEl.value || "").trim();
       var honey = (honeyEl && honeyEl.value || "").trim();
 
@@ -108,7 +104,7 @@
         if (firstBad) firstBad.focus();
       }
 
-      if (!name || !phone || !email) { fail("이름, 전화번호, 이메일을 모두 입력해 주세요."); return; }
+      if (!email) { fail("이메일 주소를 입력해 주세요."); return; }
       if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { fail("이메일 주소 형식을 확인해 주세요."); return; }
       if (honey) { fail("전송할 수 없습니다. 잠시 후 다시 시도해 주세요."); return; }
 

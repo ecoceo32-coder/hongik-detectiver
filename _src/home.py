@@ -713,8 +713,8 @@ HOME_BODY = f"""
   <div class="wrap consult">
     <div class="consult-copy">
       <span class="sec-kicker">Consultation</span>
-      <h2>상담신청은 세 가지만 적으면 됩니다</h2>
-      <p>이름, 전화번호, 이메일만 남겨 주세요. 원하시면 상담 분야(디지털 포렌식, TSCM, 가상자산 추적, 기업 리스크, 배우자 부정행위 사실조사)를 고르실 수 있습니다. 무엇을 확인하려는지는 담당자가 전화로 여쭙고 범위와 견적을 정리해 드립니다.</p>
+      <h2>상담신청은 이메일 하나만 적으면 됩니다</h2>
+      <p>이메일 주소만 남겨 주세요. 이름·전화번호·상담 분야는 적지 않으셔도 됩니다. 무엇을 확인하려는지는 담당자가 메일로 여쭙고 범위와 견적을 정리해 드립니다.</p>
       <ul class="consult-points">
         <li>{CHECK} 신청서를 확인한 담당자가 직접 연락드립니다</li>
         <li>{CHECK} 현장·기기 상황을 듣고 점검 범위를 먼저 확정합니다</li>
@@ -725,31 +725,12 @@ HOME_BODY = f"""
     </div>
     <div class="form-card">
       <h3>상담 신청</h3>
-      <p class="form-sub">아래 세 가지만 적어 주세요. 영업일 기준으로 담당자가 연락드립니다.</p>
+      <p class="form-sub">이메일 주소 하나만 적어 주세요. 영업일 기준으로 담당자가 메일로 연락드립니다.</p>
       <p class="form-assure"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 4 6v6c0 5 3.4 9.4 8 10 4.6-.6 8-5 8-10V6l-8-4Z"/><path d="m9 12 2 2 4-4"/></svg><span>걱정 마십시오. <b>비밀은 보장됩니다.</b></span></p>
       <form data-consult action="https://script.google.com/macros/s/AKfycbzUdCHz-QzJ_j--yq1klr6GLsvODcN6lSFvLZ2AtEyr4Tjj36pgZISmFRJFI0fgggoC/exec" method="POST" novalidate>
         <div class="field">
-          <label for="name">이름</label>
-          <input id="name" name="이름" type="text" placeholder="성함" autocomplete="name" required>
-        </div>
-        <div class="field">
-          <label for="phone">전화번호</label>
-          <input id="phone" name="전화번호" type="tel" placeholder="010-0000-0000" autocomplete="tel" inputmode="tel" required>
-        </div>
-        <div class="field">
           <label for="email">이메일</label>
           <input id="email" name="이메일" type="email" placeholder="name@example.com" autocomplete="email" required>
-        </div>
-        <div class="field">
-          <label for="service">상담 분야</label>
-          <select id="service" name="상담 분야">
-            <option value="">선택해 주세요</option>
-            <option>디지털 포렌식·복구</option>
-            <option>TSCM 도청·감청·몰래카메라 탐지</option>
-            <option>가상자산 추적·회수</option>
-            <option>기업 리스크 예방관리</option>
-            <option>배우자 부정행위 사실조사·증거수집</option>
-          </select>
         </div>
         <input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
         <input type="hidden" name="subject" value="[홍익탐정] 홈페이지 상담 신청이 접수되었습니다">
@@ -758,8 +739,8 @@ HOME_BODY = f"""
         <input type="hidden" name="form" value="상담 신청">
         <input type="hidden" name="_next" value="https://detec24.kr/thanks/">
         <input type="hidden" name="유입경로" value="">
-        <button class="btn btn-primary btn-lg" type="submit">상담 신청하기</button>
-        <p class="form-note">상담 접수를 위해 이름·전화번호·이메일을 수집하며, 상담 목적으로만 사용합니다. 자세한 내용은 <a href="{{P}}privacy/">개인정보처리방침</a>을 확인해 주세요.</p>
+        <button class="btn btn-primary btn-lg" type="submit"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 4 6v6c0 5 3.4 9.4 8 10 4.6-.6 8-5 8-10V6l-8-4Z"/><path d="m9 12 2 2 4-4"/></svg>비밀 보장 상담 신청하기</button>
+        <p class="form-note">상담 접수를 위해 이메일 주소만 수집하며, 상담 목적으로만 사용합니다. 자세한 내용은 <a href="{{P}}privacy/">개인정보처리방침</a>을 확인해 주세요.</p>
         <p class="form-status" role="status" aria-live="polite"></p>
       </form>
     </div>

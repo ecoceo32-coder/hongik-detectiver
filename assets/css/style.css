@@ -410,7 +410,7 @@ td strong{color:var(--ink)}
   background:var(--tint);border:1px solid var(--blue-mid);color:var(--ink-2);font-size:14.5px;line-height:1.5;
 }
 .form-assure svg{flex:none;color:var(--blue)}
-.form-assure b{color:var(--blue-deep);font-weight:800}
+.form-assure b{color:#DC2626;font-weight:800}
 .field{margin-bottom:16px}
 .field label{display:block;font-size:14px;font-weight:700;color:var(--ink-2);margin-bottom:8px}
 .field input,.field select{

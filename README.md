@@ -52,7 +52,7 @@ git add -A && git commit -m "문구 수정" && git push
 
 - 폼은 **Formspree**(`https://formspree.io/f/xkjbgzaq`, 폼 이름 `홍익탐정 상담 신청`)로 전송됩니다. 알림 수신: `ecoceo32@gmail.com`.
   - 2026-12-08 FormSubmit(Cloudflare 521 장애)에서 교체했습니다. 이전에는 FormSubmit `_cc`로 `hidt@hidt.co.kr`에 사본이 갔지만, Formspree 무료 플랜은 참조(CC)·추가 수신자 지정이 되지 않아 **지금은 `ecoceo32@gmail.com` 한 곳에만** 알림이 옵니다(필요하면 `hidt@hidt.co.kr`을 Linked Emails로 인증해 추가해야 함).
-- 폼 필드: `이름`·`전화번호`·`이메일`(클라이언트 검증), 허니팟 `_gotcha`, 숨은 `subject`·`email`(회신주소)·`_next`(thanks/)·`유입경로`.
+- 폼 필드: `이메일` 하나(클라이언트 검증), 버튼 문구 `비밀 보장 상담 신청하기`, 허니팟 `_gotcha`, 숨은 `subject`·`email`(회신주소)·`_next`(thanks/)·`유입경로`. 2027-01-02부터 이름·전화번호·상담 분야 항목은 받지 않습니다.
 - `assets/js/main.js`가 `fetch` POST(`Accept: application/json`)로 보내고 성공 응답(`{"ok":true}`)이면 `/thanks/`로 이동합니다. 실패하면 폼 아래에 오류 문구를 보여 주고 다시 누를 수 있게 둡니다(두 번째 시도는 브라우저 기본 전송 → `_next`).
 - 폼 ID는 공개 값이라 소스에 그대로 있어도 됩니다.
 - 숨은 `_next`(thanks/)는 자바스크립트가 없을 때의 이동 주소입니다. Formspree 무료 플랜은 커스텀 리다이렉트를 유료 기능으로 두므로 이 값이 무시될 수 있습니다(JS가 켜진 방문자는 `main.js`가 `/thanks/`로 이동).

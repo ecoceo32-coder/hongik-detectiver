@@ -235,7 +235,7 @@ PRIVACY = f"""
     <div class="crumb"><a href="../">홈</a><span>›</span><span>개인정보처리방침</span></div>
     <h1>개인정보처리방침</h1>
     <p class="lead">주식회사 탐정법인홍익은 상담 접수를 위해 필요한 최소한의 개인정보만 수집합니다.</p>
-    <div class="meta"><span class="tag">시행일 2026. 12. 03</span></div>
+    <div class="meta"><span class="tag">시행일 2027. 01. 02</span></div>
   </div>
 </section>
 
@@ -245,10 +245,10 @@ PRIVACY = f"""
       <h2>1. 수집하는 개인정보 항목</h2>
       <p>홈페이지 상담신청 폼을 통해 다음 항목을 수집합니다.</p>
       <ul>
-        <li>필수 항목: 이름, 전화번호, 이메일</li>
-        <li>선택 항목: 상담 분야(5대 서비스 중 선택)</li>
+        <li>필수 항목: 이메일</li>
         <li>자동 수집 항목: 접수 일시, 유입 경로(접수한 페이지 주소)</li>
       </ul>
+      <p>이름·전화번호·상담 분야는 홈페이지 상담신청 폼에서 받지 않습니다. 상담 과정에서 꼭 필요한 경우에는 별도로 동의를 받은 뒤 수집합니다.</p>
 
       <h2>2. 수집·이용 목적</h2>
       <ul>
@@ -306,11 +306,11 @@ THANKS = """
     <div class="thanks-card">
       <div class="badge"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></div>
       <h1>상담 신청이 접수되었습니다</h1>
-      <p>적어 주신 내용을 확인한 담당자가 전화로 연락드립니다. 남겨 주신 이메일로도 접수 확인 메일을 보내드립니다.</p>
+      <p>남겨 주신 이메일을 확인한 담당자가 메일로 연락드립니다. 접수 확인 메일도 같은 주소로 보내드립니다.</p>
       <div class="summary-box">
         <div><span>확인 순서</span><b>접수 확인 → 담당자 연락 → 범위·견적 안내</b></div>
-        <div><span>연락 방법</span><b>기재하신 전화번호</b></div>
-        <div><span>확인 메일</span><b>기재하신 이메일</b></div>
+        <div><span>연락 방법</span><b>기재하신 이메일</b></div>
+        <div><span>확인 메일</span><b>기재하신 이메일로 발송</b></div>
       </div>
       <p style="font-size:14px">확인 메일이 보이지 않으면 스팸함을 한 번 확인해 주세요.</p>
       <div class="hero-actions" style="justify-content:center">
@@ -327,7 +327,7 @@ write(
     page(
         "../",
         title="상담 접수 완료 | 홍익탐정",
-        desc="홍익탐정 상담 신청이 접수되었습니다. 담당자가 확인 후 기재하신 전화번호로 연락드립니다.",
+        desc="홍익탐정 상담 신청이 접수되었습니다. 담당자가 확인 후 기재하신 이메일로 연락드립니다.",
         path="/thanks/",
         keywords="홍익탐정 상담 접수",
         body=THANKS,
@@ -489,8 +489,8 @@ LLMS = f"""# 홍익탐정 (탐정법인 홍익)
 
 ## 상담 접수
 
-- 방법: 홈페이지 상담신청 폼({u("/")}#consult)으로 접수합니다. 입력 항목은 이름, 전화번호, 이메일입니다.
-- 절차: 접수 확인 → 담당자 전화 연락 → 점검·분석 범위와 견적 안내
+- 방법: 홈페이지 상담신청 폼({u("/")}#consult)으로 접수합니다. 입력 항목은 이메일뿐이며, 비밀은 보장됩니다.
+- 절차: 접수 확인 → 담당자 이메일 연락 → 점검·분석 범위와 견적 안내
 - 접수 확인: 남겨 주신 이메일로 접수 확인 메일을 보내드립니다.
 - 개인정보 처리: 상담 목적 외로 이용하지 않으며, 개인정보처리방침({u("/privacy/")})에 따릅니다.
 
