@@ -178,70 +178,93 @@ HOME_BODY = f"""
       <p>협회 소개나 교육 과정이 아니라, 지금 문제를 겪고 있는 분이 바로 판단할 수 있는 내용으로 정리했습니다.</p>
     </div>
     <div class="cards cards-5">
-      <article class="card" id="service-forensic">
-        <span class="card-num">01 — DIGITAL FORENSICS</span>
-        <h3>디지털 포렌식·복구</h3>
-        <p>지워졌거나 망가진 데이터를 원래 상태에 가깝게 되살립니다. 제조사 서비스센터에서 복구가 어렵다고 안내받은 기기도 다시 점검합니다.</p>
-        <ul>
-          <li>휴대폰·PC·노트북 데이터 복구</li>
-          <li>삭제·초기화·침수·파손 기기 점검</li>
-          <li>기업 증거 수집과 개인 자료 복구</li>
-          <li>명정보기술과 함께하는 복구·분석</li>
-          <li>건별 견적 — 상대적으로 부담이 적은 영역</li>
-        </ul>
-        <a class="more" href="#forensic">디지털 포렌식 자세히 {ARROW}</a>
+      <article class="card svc-card" id="service-forensic">
+        <figure class="svc-figure">
+          <img src="assets/img/service-1.webp" alt="노트북과 열린 하드디스크, 깨진 화면의 스마트폰, 돋보기와 되살아나는 폴더 — 디지털 포렌식·복구 일러스트" width="540" height="540" loading="lazy" decoding="async">
+        </figure>
+        <div class="svc-body">
+          <span class="card-num">01 — DIGITAL FORENSICS</span>
+          <h3>디지털 포렌식·복구</h3>
+          <p>지워졌거나 망가진 데이터를 원래 상태에 가깝게 되살립니다. 제조사 서비스센터에서 복구가 어렵다고 안내받은 기기도 다시 점검합니다.</p>
+          <ul>
+            <li>휴대폰·PC·노트북 데이터 복구</li>
+            <li>삭제·초기화·침수·파손 기기 점검</li>
+            <li>기업 증거 수집과 개인 자료 복구</li>
+            <li>명정보기술과 함께하는 복구·분석</li>
+            <li>건별 견적 — 상대적으로 부담이 적은 영역</li>
+          </ul>
+          <a class="more" href="#forensic">디지털 포렌식 자세히 {ARROW}</a>
+        </div>
       </article>
-      <article class="card" id="service-tscm">
-        <span class="card-num">02 — TSCM</span>
-        <h3>TSCM 도청·감청·몰래카메라 탐지</h3>
-        <p>주파수 대역과 물리적 은닉 지점을 함께 확인합니다. 결과는 사용 장비, 측정 시간, 점검 항목을 담은 보고서로 제출합니다.</p>
-        <ul>
-          <li>국정원 과학수사 출신 인력이 직접 점검</li>
-          <li>주파수 스펙트럼 측정 + 육안·물리 점검</li>
-          <li>오피스텔 20평 1회 기준 약 200만 원</li>
-          <li>기업 사무실은 평당 기준 견적</li>
-          <li>공공기관·입주자대표회의·전국 출장</li>
-        </ul>
-        <a class="more" href="#tscm">TSCM 기준과 비용 보기 {ARROW}</a>
+      <article class="card svc-card" id="service-tscm">
+        <figure class="svc-figure">
+          <img src="assets/img/service-2.webp" alt="천장 연기감지기 안쪽에 숨은 몰래카메라 렌즈와 신호를 탐지하는 휴대용 탐지 장비 — TSCM 도청·감청·몰래카메라 탐지 일러스트" width="540" height="540" loading="lazy" decoding="async">
+        </figure>
+        <div class="svc-body">
+          <span class="card-num">02 — TSCM</span>
+          <h3>TSCM 도청·감청·몰래카메라 탐지</h3>
+          <p>주파수 대역과 물리적 은닉 지점을 함께 확인합니다. 결과는 사용 장비, 측정 시간, 점검 항목을 담은 보고서로 제출합니다.</p>
+          <ul>
+            <li>국정원 과학수사 출신 인력이 직접 점검</li>
+            <li>주파수 스펙트럼 측정 + 육안·물리 점검</li>
+            <li>오피스텔 20평 1회 기준 약 200만 원</li>
+            <li>기업 사무실은 평당 기준 견적</li>
+            <li>공공기관·입주자대표회의·전국 출장</li>
+          </ul>
+          <a class="more" href="#tscm">TSCM 기준과 비용 보기 {ARROW}</a>
+        </div>
       </article>
-      <article class="card" id="service-crypto">
-        <span class="card-num">03 — CRYPTO TRACE</span>
-        <h3>가상자산 추적·회수</h3>
-        <p>지갑 주소와 트랜잭션 기록을 따라가 자산이 남아 있는지, 이미 빠져나갔는지 판별합니다. 회수 가능성이 있고 법적으로 문제가 없다고 판단되면 정식 절차로 진행합니다.</p>
-        <ul>
-          <li>지갑·트랜잭션 흐름 분석</li>
-          <li>이혼 소송 등 법정 증거용 거래내역 정리</li>
-          <li>착수금 + 성공보수(회수 금액의 약 20%)</li>
-          <li>회수 불가 판단 시 진행 여부를 먼저 안내</li>
-        </ul>
-        <a class="more" href="#crypto">가상자산 추적 자세히 {ARROW}</a>
+      <article class="card svc-card" id="service-crypto">
+        <figure class="svc-figure">
+          <img src="assets/img/service-3.webp" alt="지갑에서 이어진 블록들이 화살표로 연결되고 돋보기로 흐름을 추적하는 모습 — 가상자산 추적·회수 일러스트" width="540" height="540" loading="lazy" decoding="async">
+        </figure>
+        <div class="svc-body">
+          <span class="card-num">03 — CRYPTO TRACE</span>
+          <h3>가상자산 추적·회수</h3>
+          <p>지갑 주소와 트랜잭션 기록을 따라가 자산이 남아 있는지, 이미 빠져나갔는지 판별합니다. 회수 가능성이 있고 법적으로 문제가 없다고 판단되면 정식 절차로 진행합니다.</p>
+          <ul>
+            <li>지갑·트랜잭션 흐름 분석</li>
+            <li>이혼 소송 등 법정 증거용 거래내역 정리</li>
+            <li>착수금 + 성공보수(회수 금액의 약 20%)</li>
+            <li>회수 불가 판단 시 진행 여부를 먼저 안내</li>
+          </ul>
+          <a class="more" href="#crypto">가상자산 추적 자세히 {ARROW}</a>
+        </div>
       </article>
-      <article class="card" id="service-corporate">
-        <span class="card-num">04 — CORPORATE RISK</span>
-        <h3>기업 리스크 예방관리</h3>
-        <p>횡령·배임, 주주 간 갈등, 산업기밀 유출은 사고가 난 뒤보다 앞에서 막는 편이 훨씬 적게 듭니다. 내부감사와 증거 수집을 전문 파트너와 함께 진행합니다.</p>
-        <ul>
-          <li>횡령·배임 내부 조사</li>
-          <li>주주 갈등·경영권 분쟁 자료 정리</li>
-          <li>산업기밀·영업비밀 유출 대응</li>
-          <li>법률·회계 전문 파트너 제휴 대응</li>
-        </ul>
-        <a class="more" href="#corporate">기업 리스크 자세히 {ARROW}</a>
+      <article class="card svc-card" id="service-corporate">
+        <figure class="svc-figure">
+          <img src="assets/img/service-4.webp" alt="유리빌딩과 방패, 잠긴 서류 폴더, 돋보기 아래 차트 — 기업 리스크 예방관리 일러스트" width="540" height="540" loading="lazy" decoding="async">
+        </figure>
+        <div class="svc-body">
+          <span class="card-num">04 — CORPORATE RISK</span>
+          <h3>기업 리스크 예방관리</h3>
+          <p>횡령·배임, 주주 간 갈등, 산업기밀 유출은 사고가 난 뒤보다 앞에서 막는 편이 훨씬 적게 듭니다. 내부감사와 증거 수집을 전문 파트너와 함께 진행합니다.</p>
+          <ul>
+            <li>횡령·배임 내부 조사</li>
+            <li>주주 갈등·경영권 분쟁 자료 정리</li>
+            <li>산업기밀·영업비밀 유출 대응</li>
+            <li>법률·회계 전문 파트너 제휴 대응</li>
+          </ul>
+          <a class="more" href="#corporate">기업 리스크 자세히 {ARROW}</a>
+        </div>
       </article>
-      <article class="card card-wide" id="service-factfinding">
-        <div class="card-lead">
+      <article class="card svc-card" id="service-factfinding">
+        <figure class="svc-figure">
+          <img src="assets/img/service-5.webp" alt="카메라와 달력, 시계열 노트, 위치 핀, 발자국 — 배우자 부정행위 사실조사·증거수집 일러스트" width="540" height="540" loading="lazy" decoding="async">
+        </figure>
+        <div class="svc-body">
           <span class="card-num">05 — FACT-FINDING</span>
           <h3>배우자 부정행위 사실조사·증거수집</h3>
           <p>이혼·상간자 소송에서 실제로 효력을 인정받을 수 있는 사실관계만 적법하게 확인합니다. 위법 수단은 원천 배제하고, 시간·장소·동선과 정황을 사실조사 보고서로 정리해 드립니다.</p>
+          <ul>
+            <li>배우자 외도·유책 사유 사실확인 조사</li>
+            <li>상간자 소송·위자료 청구용 적법 채증</li>
+            <li>공개 장소 현장 기록 및 시계열 동선 보고서</li>
+            <li>디지털 포렌식·가상자산 추적과 원스톱 연계</li>
+            <li>정식 서면 위임계약 및 종결 후 원본 영구 파기</li>
+          </ul>
           <a class="more" href="#factfinding">배우자 부정행위 사실조사 자세히 {ARROW}</a>
         </div>
-        <ul>
-          <li>배우자 외도·유책 사유 사실확인 조사</li>
-          <li>상간자 소송·위자료 청구용 적법 채증</li>
-          <li>공개 장소 현장 기록 및 시계열 동선 보고서</li>
-          <li>디지털 포렌식·가상자산 추적과 원스톱 연계</li>
-          <li>정식 서면 위임계약 및 종결 후 원본 영구 파기</li>
-        </ul>
       </article>
     </div>
   </div>

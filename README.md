@@ -37,6 +37,7 @@ git add -A && git commit -m "문구 수정" && git push
 - `assets/css/style.css`, `assets/js/main.js` — 디자인·동작 (직접 수정 가능)
 - `assets/img/field-*.webp` — 홈 현장 기록 사진(공식 블로그 원본을 크롭·보정), `hero-light-office-v2.webp` — 홈 히어로 사진(화이트 톤 상담실)
 - `assets/img/process-step-1~4.webp` — 홈 「의뢰 진행 4단계」(`#process`) 카드 일러스트(540×490, 비공개 상담·서면 계약·견적·합법 현장 조사·결과 보고서·파기). 카드·배지·화살표는 `_src/home.py`의 `.proc-*` 마크업과 `style.css`의 `process · 의뢰 진행 4단계` 블록에서 만듭니다.
+- `assets/img/service-1~5.webp` — 홈 「5대 서비스」(`#services`) 카드 상단 일러스트(540×540, 디지털 포렌식·복구 / TSCM 탐지 / 가상자산 추적·회수 / 기업 리스크 예방관리 / 배우자 부정행위 사실조사·증거수집). `process-step-*`와 같은 화이트·로열 블루 라인아트. 카드·3+2 그리드는 `_src/home.py`의 `.svc-*` 마크업과 `style.css`의 `5대 서비스 — 일러스트 카드` 블록에서 만듭니다.
 
 ### 디자인 테마 (2027-01-01 갱신)
 
@@ -64,4 +65,4 @@ git add -A && git commit -m "문구 수정" && git push
 
 ## 홈 섹션 순서 (2026-12-04 기준)
 
-hero → 지표(600명·100여 명) → 인력·고객(`#team`) → 5대 서비스(`#services`, 05 FACT-FINDING은 가로 카드) → TSCM(`#tscm`) → 현장 기록(`#field`, 사진 4장) → 비용 → 포렌식(`#forensic`) → 가상자산(`#crypto`) → 기업 리스크(`#corporate`) → 사실조사(`#factfinding`) → 진행 순서 → 비전(`#vision`) → 법적 근거(`#legal`) → 보고서(`#report-spec`) → FAQ(`#faq`) → 상담(`#consult`)
+hero → 지표(600명·100여 명) → 인력·고객(`#team`) → 5대 서비스(`#services`, 일러스트 카드 3+2 중앙 정렬) → TSCM(`#tscm`) → 현장 기록(`#field`, 사진 4장) → 비용 → 포렌식(`#forensic`) → 가상자산(`#crypto`) → 기업 리스크(`#corporate`) → 사실조사(`#factfinding`) → 진행 순서 → 비전(`#vision`) → 법적 근거(`#legal`) → 보고서(`#report-spec`) → FAQ(`#faq`) → 상담(`#consult`)
